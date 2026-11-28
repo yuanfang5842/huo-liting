@@ -1,12 +1,11 @@
 {
-  "updated": "2026-11-28 00:44 UTC",
+  "updated": "2026-11-28 14:37 UTC",
   "offline": false,
   "sources": [
     "✅ 天行KEY已配置(145c****)",
     "天行数据·健康/国内",
     "GDELT·国内新药/临床/科研",
-    "GDELT·海外FDA与全球进展",
-    "GDELT·政策/医保/行业"
+    "GDELT·海外FDA与全球进展"
   ],
   "grouped": {
     "国内新药/临床/科研": [
@@ -29,14 +28,6 @@
     ],
     "海外FDA与全球进展": [
       {
-        "title": "Dr . Falk Pharma and Renexxion Reach Alignment with FDA and EMA on Phase 3 Program for Naronapride in Gastroparesis",
-        "src": "manilatimes.net",
-        "url": "https://www.manilatimes.net/2026/10/21/tmt-newswire/globenewswire/dr-falk-pharma-and-renexxion-reach-alignment-with-fda-and-ema-on-phase-3-program-for-naronapride-in-gastroparesis/2450778",
-        "date": "10月21日",
-        "desc": "",
-        "dom": false
-      },
-      {
         "title": "SOT106 Lands Dual FDA Designations for Osteosarcoma and Soft Tissue Sarcoma",
         "src": "onclive.com",
         "url": "https://www.onclive.com/view/sot106-lands-dual-fda-designations-for-osteosarcoma-and-soft-tissue-sarcoma",
@@ -51,17 +42,16 @@
         "date": "9月10日",
         "desc": "",
         "dom": false
+      },
+      {
+        "title": "PIMJETMI® ( pimicotinib ) Developed by Abbisko Therapeutics and Licensed by Merck KGaA , Darmstadt , Germany Receive U . S . FDA Approval for TGCT",
+        "src": "manilatimes.net",
+        "url": "https://www.manilatimes.net/2026/11/11/tmt-newswire/pr-newswire/pimjetmi-pimicotinib-developed-by-abbisko-therapeutics-and-licensed-by-merck-kgaa-darmstadt-germany-receive-us-fda-approval-for-tgct/2467209",
+        "date": "11月11日",
+        "desc": "",
+        "dom": false
       }
     ],
-    "政策/医保/行业": [
-      {
-        "title": "呼吸道疾病进入高发季 儿童什么时候需要就医",
-        "src": "中华国内",
-        "url": "https://news.china.com/domestic/945/20261126/49908082.html",
-        "date": "11月26日",
-        "desc": "",
-        "dom": true
-      }
-    ]
+    "政策/医保/行业": []
   }
 }
