@@ -1,5 +1,5 @@
 {
-  "updated": "2026-11-29 04:07 UTC",
+  "updated": "2026-11-29 14:38 UTC",
   "offline": false,
   "sources": [
     "✅ 天行KEY已配置(145c****)",
@@ -56,30 +56,6 @@
           "src": "中华国内",
           "url": "https://news.china.com/domestic/945/20261128/49914973.html",
           "date": "11月28日",
-          "desc": "",
-          "dom": true
-        },
-        {
-          "title": "From barbecue to immersive theater , diverse consumption scenarios bring new vitality to China consumer market",
-          "src": "china.org.cn",
-          "url": "http://www.china.org.cn/2026-09/25/content_118712917.shtml",
-          "date": "9月25日",
-          "desc": "",
-          "dom": true
-        },
-        {
-          "title": "China consumer , wholesale inflation rebound in August",
-          "src": "cnbc.com",
-          "url": "https://www.cnbc.com/2026/09/09/china-cpi-ppi-august-oil-prices-tech-manufacturing-.html",
-          "date": "9月9日",
-          "desc": "",
-          "dom": true
-        },
-        {
-          "title": "( China Economic Roundtable ) Service consumption outpaces goods as China consumer market enters new stage : experts",
-          "src": "bignewsnetwork.com",
-          "url": "http://www.bignewsnetwork.com/news/279328015/china-economic-roundtable-service-consumption-outpaces-goods-as-china-consumer-market-enters-new-stage-experts",
-          "date": "9月24日",
           "desc": "",
           "dom": true
         }
