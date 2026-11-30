@@ -1,12 +1,9 @@
 {
-  "updated": "2026-11-30 04:41 UTC",
+  "updated": "2026-11-30 17:32 UTC",
   "offline": false,
   "sources": [
     "✅ 天行KEY已配置(145c****)",
     "天行数据·财经/国内",
-    "GDELT·半导体产业政策与进展及风险",
-    "GDELT·商业航天产业政策与进展",
-    "GDELT·医药行业产业政策与进展",
     "GDELT·其它重大政策及事件"
   ],
   "modules": [
@@ -16,77 +13,11 @@
     },
     {
       "name": "半导体产业政策与进展及风险",
-      "items": [
-        {
-          "title": "China chip push gains momentum as breakthroughs spread from manufacturing to AI processors",
-          "src": "globaltimes.cn",
-          "url": "https://www.globaltimes.cn/page/202609/1371061.shtml",
-          "date": "9月21日",
-          "desc": "",
-          "dom": true
-        },
-        {
-          "title": "Can China chip ambitions reshape the global tech landscape ?",
-          "src": "channelnewsasia.com",
-          "url": "https://www.channelnewsasia.com/interactive/china-chip-ambitions-semiconductor-duv-euv/?cid=internal_homepage-spotlight_house-ads_11092026_cna",
-          "date": "9月11日",
-          "desc": "",
-          "dom": true
-        },
-        {
-          "title": "Elon Musk says ASML and other critical semiconductor equipment suppliers will expedite shipments to Terafab facility targets volume chip production by Q3 - Q4 , 2028 , in  highly aspirational  timeline",
-          "src": "tomshardware.com",
-          "url": "https://www.tomshardware.com/tech-industry/semiconductors/elon-musk-says-asml-and-other-critical-semiconductor-equipment-suppliers-will-expedite-shipments-to-terafab-facility-targets-volume-chip-production-by-q3-q4-2028-in-highly-aspirational-timeline",
-          "date": "10月21日",
-          "desc": "",
-          "dom": false
-        }
-      ]
+      "items": []
     },
     {
       "name": "商业航天产业政策与进展",
-      "items": [
-        {
-          "title": "巴航天员见证中国空间站换班 太空接力故事",
-          "src": "中华国内",
-          "url": "https://news.china.com/socialgd/10000169/20261129/49916217.html",
-          "date": "11月29日",
-          "desc": "",
-          "dom": true
-        },
-        {
-          "title": "China CERES - 2 rocket returns to flight , placing four satellites into orbit",
-          "src": "globaltimes.cn",
-          "url": "https://www.globaltimes.cn/page/202611/1373836.shtml",
-          "date": "11月7日",
-          "desc": "",
-          "dom": true
-        },
-        {
-          "title": "Kinetica - 1 successfully launches 9 satellites as China completes 6 orbital launches in 6 days",
-          "src": "globaltimes.cn",
-          "url": "https://www.globaltimes.cn/page/202609/1370940.shtml",
-          "date": "9月20日",
-          "desc": "",
-          "dom": true
-        },
-        {
-          "title": "China Long March rockets carry forward historic grit for new space exploration",
-          "src": "globaltimes.cn",
-          "url": "https://www.globaltimes.cn/page/202610/1372503.shtml",
-          "date": "10月18日",
-          "desc": "",
-          "dom": true
-        },
-        {
-          "title": "Prediction : 2 Space Stocks That Could Join SpaceX and Rocket Lab in the Nasdaq - 100 by 2030",
-          "src": "fool.com",
-          "url": "https://www.fool.com/investing/2026/10/02/prediction-2-space-stocks-that-could-join-spacex-i/",
-          "date": "10月2日",
-          "desc": "",
-          "dom": false
-        }
-      ]
+      "items": []
     },
     {
       "name": "新能源产业政策与进展",
@@ -94,32 +25,7 @@
     },
     {
       "name": "医药行业产业政策与进展",
-      "items": [
-        {
-          "title": "The Race for the Next Big Weight - Loss Drug Is On and China Wants In",
-          "src": "hindustantimes.com",
-          "url": "https://www.hindustantimes.com/world-news/the-race-for-the-next-big-weight-loss-drug-is-on-and-china-wants-in-101789117958664.html",
-          "date": "9月11日",
-          "desc": "",
-          "dom": true
-        },
-        {
-          "title": "The race for the next big weight - loss drug is on and China wants in",
-          "src": "livemint.com",
-          "url": "https://www.livemint.com/global/the-race-for-the-next-big-weight-loss-drug-is-on-and-china-wants-in-11789089503857.html",
-          "date": "9月11日",
-          "desc": "",
-          "dom": true
-        },
-        {
-          "title": "India biotech start - ups need patient capital to drive novel drug innovation , industry leaders say",
-          "src": "thehindubusinessline.com",
-          "url": "https://www.thehindubusinessline.com/companies/indias-biotech-start-ups-need-patient-capital-to-drive-novel-drug-innovation-industry-leaders-say/article71487718.ece",
-          "date": "9月20日",
-          "desc": "",
-          "dom": false
-        }
-      ]
+      "items": []
     },
     {
       "name": "消费产业政策与进展",
@@ -128,6 +34,14 @@
     {
       "name": "其它重大政策及事件",
       "items": [
+        {
+          "title": "“2026中国企业500强”发布 千亿级企业扩容",
+          "src": "中国日报财经",
+          "url": "//caijing.chinadaily.com.cn/a/202611/30/WS6b0d49f9e4b0e14252fce797.html",
+          "date": "11月30日",
+          "desc": "2026-11-3018:02",
+          "dom": true
+        },
         {
           "title": "世界乳业峰会在新西兰举行，伊利连续5次捧起“乳业奥斯卡”",
           "src": "中国日报财经",
@@ -150,14 +64,6 @@
           "url": "//caijing.chinadaily.com.cn/a/202611/30/WS6b0cd243e4b0e14252fce238.html",
           "date": "11月30日",
           "desc": "2026-11-3009:32",
-          "dom": true
-        },
-        {
-          "title": "今日起A股融资保证金比例下限降至80%",
-          "src": "中国日报财经",
-          "url": "//caijing.chinadaily.com.cn/a/202611/30/WS6b0cd2a7e4b0e14252fce23b.html",
-          "date": "11月30日",
-          "desc": "2026-11-3009:33",
           "dom": true
         }
       ]
