@@ -1,9 +1,12 @@
 {
-  "updated": "2026-11-30 17:32 UTC",
+  "updated": "2026-12-01 07:57 UTC",
   "offline": false,
   "sources": [
     "✅ 天行KEY已配置(145c****)",
     "天行数据·财经/国内",
+    "GDELT·半导体产业政策与进展及风险",
+    "GDELT·医药行业产业政策与进展",
+    "GDELT·消费产业政策与进展",
     "GDELT·其它重大政策及事件"
   ],
   "modules": [
@@ -13,7 +16,32 @@
     },
     {
       "name": "半导体产业政策与进展及风险",
-      "items": []
+      "items": [
+        {
+          "title": "China chip push gains momentum as breakthroughs spread from manufacturing to AI processors",
+          "src": "globaltimes.cn",
+          "url": "https://www.globaltimes.cn/page/202609/1371061.shtml",
+          "date": "9月21日",
+          "desc": "",
+          "dom": true
+        },
+        {
+          "title": "Can China chip ambitions reshape the global tech landscape ?",
+          "src": "channelnewsasia.com",
+          "url": "https://www.channelnewsasia.com/interactive/china-chip-ambitions-semiconductor-duv-euv/?cid=internal_homepage-spotlight_house-ads_11092026_cna",
+          "date": "9月11日",
+          "desc": "",
+          "dom": true
+        },
+        {
+          "title": "Elon Musk says ASML and other critical semiconductor equipment suppliers will expedite shipments to Terafab facility targets volume chip production by Q3 - Q4 , 2028 , in  highly aspirational  timeline",
+          "src": "tomshardware.com",
+          "url": "https://www.tomshardware.com/tech-industry/semiconductors/elon-musk-says-asml-and-other-critical-semiconductor-equipment-suppliers-will-expedite-shipments-to-terafab-facility-targets-volume-chip-production-by-q3-q4-2028-in-highly-aspirational-timeline",
+          "date": "10月21日",
+          "desc": "",
+          "dom": false
+        }
+      ]
     },
     {
       "name": "商业航天产业政策与进展",
@@ -25,45 +53,103 @@
     },
     {
       "name": "医药行业产业政策与进展",
-      "items": []
+      "items": [
+        {
+          "title": "The Race for the Next Big Weight - Loss Drug Is On and China Wants In",
+          "src": "hindustantimes.com",
+          "url": "https://www.hindustantimes.com/world-news/the-race-for-the-next-big-weight-loss-drug-is-on-and-china-wants-in-101789117958664.html",
+          "date": "9月11日",
+          "desc": "",
+          "dom": true
+        },
+        {
+          "title": "The race for the next big weight - loss drug is on and China wants in",
+          "src": "livemint.com",
+          "url": "https://www.livemint.com/global/the-race-for-the-next-big-weight-loss-drug-is-on-and-china-wants-in-11789089503857.html",
+          "date": "9月11日",
+          "desc": "",
+          "dom": true
+        },
+        {
+          "title": "India biotech start - ups need patient capital to drive novel drug innovation , industry leaders say",
+          "src": "thehindubusinessline.com",
+          "url": "https://www.thehindubusinessline.com/companies/indias-biotech-start-ups-need-patient-capital-to-drive-novel-drug-innovation-industry-leaders-say/article71487718.ece",
+          "date": "9月20日",
+          "desc": "",
+          "dom": false
+        }
+      ]
     },
     {
       "name": "消费产业政策与进展",
-      "items": []
+      "items": [
+        {
+          "title": "From barbecue to immersive theater , diverse consumption scenarios bring new vitality to China consumer market",
+          "src": "china.org.cn",
+          "url": "http://www.china.org.cn/2026-09/25/content_118712917.shtml",
+          "date": "9月25日",
+          "desc": "",
+          "dom": true
+        },
+        {
+          "title": "China consumer , wholesale inflation rebound in August",
+          "src": "cnbc.com",
+          "url": "https://www.cnbc.com/2026/09/09/china-cpi-ppi-august-oil-prices-tech-manufacturing-.html",
+          "date": "9月9日",
+          "desc": "",
+          "dom": true
+        },
+        {
+          "title": "( China Economic Roundtable ) Service consumption outpaces goods as China consumer market enters new stage : experts",
+          "src": "bignewsnetwork.com",
+          "url": "http://www.bignewsnetwork.com/news/279328015/china-economic-roundtable-service-consumption-outpaces-goods-as-china-consumer-market-enters-new-stage-experts",
+          "date": "9月24日",
+          "desc": "",
+          "dom": true
+        },
+        {
+          "title": "China Consumer Stocks Near Decade Lows as AI Shares Surge",
+          "src": "econotimes.com",
+          "url": "http://www.econotimes.com/China-Consumer-Stocks-Near-Decade-Lows-as-AI-Shares-Surge-1753152",
+          "date": "9月27日",
+          "desc": "",
+          "dom": true
+        }
+      ]
     },
     {
       "name": "其它重大政策及事件",
       "items": [
         {
-          "title": "“2026中国企业500强”发布 千亿级企业扩容",
+          "title": "中国牵头的AI标准，海外用起来了吗？",
           "src": "中国日报财经",
-          "url": "//caijing.chinadaily.com.cn/a/202611/30/WS6b0d49f9e4b0e14252fce797.html",
-          "date": "11月30日",
-          "desc": "2026-11-3018:02",
+          "url": "//caijing.chinadaily.com.cn/a/202612/01/WS6b0e2a25e4b0e14252fce827.html",
+          "date": "12月1日",
+          "desc": "标准是产业发展的“通用语言”和全球合作的“信任基石”。中国在人工智能国际标准领域起到什么样的作用？这些标准在海外被用在哪儿、谁在用？2026-12-0109:59",
           "dom": true
         },
         {
-          "title": "世界乳业峰会在新西兰举行，伊利连续5次捧起“乳业奥斯卡”",
+          "title": "6G试点，能给普通人生产生活带来什么改变？",
           "src": "中国日报财经",
-          "url": "//cn.chinadaily.com.cn/a/202611/25/WS6b0cda1ce4b0e14252fce27b.html",
-          "date": "11月25日",
-          "desc": "当地时间11月16日至18日，由国际乳联（IDF）主办的2026世界乳业峰会在新西兰奥克兰盛大举行。伊利凭借“牧场环境风险筛查与智能预警系统”摘得“食品安全设备创新奖”，“全自动微生物智能检测平台”获得“食品安全设备创新奖”提名。2026-11-2510:05",
+          "url": "//caijing.chinadaily.com.cn/a/202612/01/WS6b0e256ee4b0e14252fce7fe.html",
+          "date": "12月1日",
+          "desc": "2026-12-0109:38",
           "dom": true
         },
         {
-          "title": "12月新规，一起来看",
+          "title": "年内港股IPO募资总额 已突破4000亿港元",
           "src": "中国日报财经",
-          "url": "//caijing.chinadaily.com.cn/a/202611/30/WS6b0cd16ae4b0e14252fce235.html",
-          "date": "11月30日",
-          "desc": "2026-11-3009:28",
+          "url": "//caijing.chinadaily.com.cn/a/202612/01/WS6b0e25f6e4b0e14252fce801.html",
+          "date": "12月1日",
+          "desc": "2026-12-0109:41",
           "dom": true
         },
         {
-          "title": "明日起个税专项附加扣除开始确认！这些易错点要注意",
+          "title": "3.0版将生效 中国与东盟经贸合作向规则协同跃升",
           "src": "中国日报财经",
-          "url": "//caijing.chinadaily.com.cn/a/202611/30/WS6b0cd243e4b0e14252fce238.html",
-          "date": "11月30日",
-          "desc": "2026-11-3009:32",
+          "url": "//caijing.chinadaily.com.cn/a/202612/01/WS6b0e2681e4b0e14252fce813.html",
+          "date": "12月1日",
+          "desc": "2026-12-0109:44",
           "dom": true
         }
       ]

@@ -1,5 +1,5 @@
 {
-  "updated": "2026-11-30 17:32 UTC",
+  "updated": "2026-12-01 07:57 UTC",
   "offline": false,
   "sources": [
     "✅ 天行KEY已配置(145c****)",
@@ -32,6 +32,14 @@
         "src": "mondaq.com",
         "url": "https://www.mondaq.com:443/unitedstates/life-sciences-biotechnology-nanotechnology/1841128/fda-sharpens-its-pencil-and-oversight-tools-on-global-clinical-trial-data",
         "date": "9月10日",
+        "desc": "",
+        "dom": false
+      },
+      {
+        "title": "PIMJETMI® ( pimicotinib ) Developed by Abbisko Therapeutics and Licensed by Merck KGaA , Darmstadt , Germany Receive U . S . FDA Approval for TGCT",
+        "src": "manilatimes.net",
+        "url": "https://www.manilatimes.net/2026/11/11/tmt-newswire/pr-newswire/pimjetmi-pimicotinib-developed-by-abbisko-therapeutics-and-licensed-by-merck-kgaa-darmstadt-germany-receive-us-fda-approval-for-tgct/2467209",
+        "date": "11月11日",
         "desc": "",
         "dom": false
       }
