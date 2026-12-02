@@ -1,10 +1,10 @@
 {
-  "updated": "2026-12-01 07:57 UTC",
+  "updated": "2026-12-02 09:34 UTC",
   "offline": false,
   "sources": [
     "✅ 天行KEY已配置(145c****)",
     "天行数据·财经/国内",
-    "GDELT·半导体产业政策与进展及风险",
+    "GDELT·商业航天产业政策与进展",
     "GDELT·医药行业产业政策与进展",
     "GDELT·消费产业政策与进展",
     "GDELT·其它重大政策及事件"
@@ -16,36 +16,52 @@
     },
     {
       "name": "半导体产业政策与进展及风险",
+      "items": []
+    },
+    {
+      "name": "商业航天产业政策与进展",
       "items": [
         {
-          "title": "China chip push gains momentum as breakthroughs spread from manufacturing to AI processors",
+          "title": "天宫寄回“奋斗、幸福”礼包 航天合作结出新成果",
+          "src": "中华国内",
+          "url": "https://news.china.com/domestic/945/20261202/49926773.html",
+          "date": "12月2日",
+          "desc": "",
+          "dom": true
+        },
+        {
+          "title": "China CERES - 2 rocket returns to flight , placing four satellites into orbit",
           "src": "globaltimes.cn",
-          "url": "https://www.globaltimes.cn/page/202609/1371061.shtml",
-          "date": "9月21日",
+          "url": "https://www.globaltimes.cn/page/202611/1373836.shtml",
+          "date": "11月7日",
           "desc": "",
           "dom": true
         },
         {
-          "title": "Can China chip ambitions reshape the global tech landscape ?",
-          "src": "channelnewsasia.com",
-          "url": "https://www.channelnewsasia.com/interactive/china-chip-ambitions-semiconductor-duv-euv/?cid=internal_homepage-spotlight_house-ads_11092026_cna",
-          "date": "9月11日",
+          "title": "Kinetica - 1 successfully launches 9 satellites as China completes 6 orbital launches in 6 days",
+          "src": "globaltimes.cn",
+          "url": "https://www.globaltimes.cn/page/202609/1370940.shtml",
+          "date": "9月20日",
           "desc": "",
           "dom": true
         },
         {
-          "title": "Elon Musk says ASML and other critical semiconductor equipment suppliers will expedite shipments to Terafab facility targets volume chip production by Q3 - Q4 , 2028 , in  highly aspirational  timeline",
-          "src": "tomshardware.com",
-          "url": "https://www.tomshardware.com/tech-industry/semiconductors/elon-musk-says-asml-and-other-critical-semiconductor-equipment-suppliers-will-expedite-shipments-to-terafab-facility-targets-volume-chip-production-by-q3-q4-2028-in-highly-aspirational-timeline",
-          "date": "10月21日",
+          "title": "China Long March rockets carry forward historic grit for new space exploration",
+          "src": "globaltimes.cn",
+          "url": "https://www.globaltimes.cn/page/202610/1372503.shtml",
+          "date": "10月18日",
+          "desc": "",
+          "dom": true
+        },
+        {
+          "title": "Prediction : 2 Space Stocks That Could Join SpaceX and Rocket Lab in the Nasdaq - 100 by 2030",
+          "src": "fool.com",
+          "url": "https://www.fool.com/investing/2026/10/02/prediction-2-space-stocks-that-could-join-spacex-i/",
+          "date": "10月2日",
           "desc": "",
           "dom": false
         }
       ]
-    },
-    {
-      "name": "商业航天产业政策与进展",
-      "items": []
     },
     {
       "name": "新能源产业政策与进展",
@@ -84,35 +100,11 @@
       "name": "消费产业政策与进展",
       "items": [
         {
-          "title": "From barbecue to immersive theater , diverse consumption scenarios bring new vitality to China consumer market",
-          "src": "china.org.cn",
-          "url": "http://www.china.org.cn/2026-09/25/content_118712917.shtml",
-          "date": "9月25日",
-          "desc": "",
-          "dom": true
-        },
-        {
-          "title": "China consumer , wholesale inflation rebound in August",
-          "src": "cnbc.com",
-          "url": "https://www.cnbc.com/2026/09/09/china-cpi-ppi-august-oil-prices-tech-manufacturing-.html",
-          "date": "9月9日",
-          "desc": "",
-          "dom": true
-        },
-        {
-          "title": "( China Economic Roundtable ) Service consumption outpaces goods as China consumer market enters new stage : experts",
-          "src": "bignewsnetwork.com",
-          "url": "http://www.bignewsnetwork.com/news/279328015/china-economic-roundtable-service-consumption-outpaces-goods-as-china-consumer-market-enters-new-stage-experts",
-          "date": "9月24日",
-          "desc": "",
-          "dom": true
-        },
-        {
-          "title": "China Consumer Stocks Near Decade Lows as AI Shares Surge",
-          "src": "econotimes.com",
-          "url": "http://www.econotimes.com/China-Consumer-Stocks-Near-Decade-Lows-as-AI-Shares-Surge-1753152",
-          "date": "9月27日",
-          "desc": "",
+          "title": "出口大涨65% 中国汽车要“换个活法”",
+          "src": "中国日报财经",
+          "url": "//caijing.chinadaily.com.cn/a/202612/02/WS6b0f8176e4b0e14252fcec6e.html",
+          "date": "12月2日",
+          "desc": "2026-12-0210:21",
           "dom": true
         }
       ]
@@ -121,35 +113,35 @@
       "name": "其它重大政策及事件",
       "items": [
         {
-          "title": "中国牵头的AI标准，海外用起来了吗？",
+          "title": "央行这两部新规，将如何影响你的“钱袋子”",
           "src": "中国日报财经",
-          "url": "//caijing.chinadaily.com.cn/a/202612/01/WS6b0e2a25e4b0e14252fce827.html",
-          "date": "12月1日",
-          "desc": "标准是产业发展的“通用语言”和全球合作的“信任基石”。中国在人工智能国际标准领域起到什么样的作用？这些标准在海外被用在哪儿、谁在用？2026-12-0109:59",
+          "url": "//caijing.chinadaily.com.cn/a/202612/02/WS6b0f81bae4b0e14252fcec75.html",
+          "date": "12月2日",
+          "desc": "2026-12-0210:25",
           "dom": true
         },
         {
-          "title": "6G试点，能给普通人生产生活带来什么改变？",
+          "title": "C财经｜AI 狂欢，继续？",
           "src": "中国日报财经",
-          "url": "//caijing.chinadaily.com.cn/a/202612/01/WS6b0e256ee4b0e14252fce7fe.html",
-          "date": "12月1日",
-          "desc": "2026-12-0109:38",
+          "url": "//caijing.chinadaily.com.cn/a/202611/27/WS6b0cce1fe4b0e14252fce22e.html",
+          "date": "11月27日",
+          "desc": "科技巨头们在AI上的“下注”，能否沉淀为真金白银的回报与现金流，市场仍在多重不确定因素中迟疑观望。2026-11-2720:00",
           "dom": true
         },
         {
-          "title": "年内港股IPO募资总额 已突破4000亿港元",
+          "title": "C财经｜算法入局，“黑五”迭代",
           "src": "中国日报财经",
-          "url": "//caijing.chinadaily.com.cn/a/202612/01/WS6b0e25f6e4b0e14252fce801.html",
+          "url": "//caijing.chinadaily.com.cn/a/202612/01/WS6b0e3f6ce4b0e14252fce8a8.html",
           "date": "12月1日",
-          "desc": "2026-12-0109:41",
+          "desc": "AI工具成为美国消费者比价、种草的新利器。2026-12-0111:30",
           "dom": true
         },
         {
-          "title": "3.0版将生效 中国与东盟经贸合作向规则协同跃升",
+          "title": "C财经 | 1 万块一台 “外卖战车”？张雪机车为何盯上骑手群体",
           "src": "中国日报财经",
-          "url": "//caijing.chinadaily.com.cn/a/202612/01/WS6b0e2681e4b0e14252fce813.html",
-          "date": "12月1日",
-          "desc": "2026-12-0109:44",
+          "url": "//caijing.chinadaily.com.cn/a/202611/26/WS6b07a572e4b0e14252fcd906.html",
+          "date": "11月26日",
+          "desc": "从世界超级摩托车锦标赛（WSBK）领奖台到外卖站点，一台明年才亮相的电摩，先在评论区被算了一笔账。2026-11-2611:20",
           "dom": true
         }
       ]

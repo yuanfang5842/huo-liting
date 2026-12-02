@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-01 07:57 UTC",
+  "updated": "2026-12-02 09:34 UTC",
   "offline": false,
   "sources": [
     "✅ 天行KEY已配置(145c****)",
@@ -10,36 +10,36 @@
   "grouped": {
     "国内新药/临床/科研": [
       {
-        "title": "Move Aside , Moderna : This mRNA Stock Is Sitting on a Cash Pile and a Deep Cancer Pipeline",
-        "src": "aol.com",
-        "url": "https://www.aol.com/articles/move-aside-moderna-mrna-stock-164300000.html",
-        "date": "10月17日",
+        "title": "IASO Bio Announces NMPA IND Approval for IASO208 , Advancing Its In Vivo CAR - T Platform into Synchronized U . S .- China Clinical Development",
+        "src": "prnewswire.com",
+        "url": "https://www.prnewswire.com/news-releases/iaso-bio-announces-nmpa-ind-approval-for-iaso208-advancing-its-in-vivo-car-t-platform-into-synchronized-uschina-clinical-development-302935962.html",
+        "date": "11月11日",
         "desc": "",
-        "dom": false
+        "dom": true
       }
     ],
     "海外FDA与全球进展": [
       {
-        "title": "SOT106 Lands Dual FDA Designations for Osteosarcoma and Soft Tissue Sarcoma",
-        "src": "onclive.com",
-        "url": "https://www.onclive.com/view/sot106-lands-dual-fda-designations-for-osteosarcoma-and-soft-tissue-sarcoma",
+        "title": "FDA Approves First Treatment for MCT8 Deficiency",
+        "src": "fda.gov",
+        "url": "https://www.fda.gov/news-events/press-announcements/fda-approves-first-treatment-mct8-deficiency",
         "date": "9月28日",
         "desc": "",
         "dom": false
       },
       {
-        "title": "FDA Sharpens Its Pencil And Oversight Tools On Global Clinical Trial Data",
-        "src": "mondaq.com",
-        "url": "https://www.mondaq.com:443/unitedstates/life-sciences-biotechnology-nanotechnology/1841128/fda-sharpens-its-pencil-and-oversight-tools-on-global-clinical-trial-data",
-        "date": "9月10日",
+        "title": "FDA OKs Lyrfigtu for previously treated bile duct cancer",
+        "src": "healio.com",
+        "url": "https://www.healio.com/news/hematology-oncology/20260923/lyrfigtu-gains-fda-approval-for-previously-treated-cholangiocarcinoma-with-fgfr2-mutation",
+        "date": "9月23日",
         "desc": "",
         "dom": false
       },
       {
-        "title": "PIMJETMI® ( pimicotinib ) Developed by Abbisko Therapeutics and Licensed by Merck KGaA , Darmstadt , Germany Receive U . S . FDA Approval for TGCT",
-        "src": "manilatimes.net",
-        "url": "https://www.manilatimes.net/2026/11/11/tmt-newswire/pr-newswire/pimjetmi-pimicotinib-developed-by-abbisko-therapeutics-and-licensed-by-merck-kgaa-darmstadt-germany-receive-us-fda-approval-for-tgct/2467209",
-        "date": "11月11日",
+        "title": "FDA Approves Novel Treatment for Coronary ISR",
+        "src": "dicardiology.com",
+        "url": "https://www.dicardiology.com/content/fda-approves-novel-treatment-coronary-isr",
+        "date": "9月24日",
         "desc": "",
         "dom": false
       }
