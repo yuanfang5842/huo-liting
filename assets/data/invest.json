@@ -1,10 +1,11 @@
 {
-  "updated": "2026-12-02 09:34 UTC",
+  "updated": "2026-12-03 13:57 UTC",
   "offline": false,
   "sources": [
     "✅ 天行KEY已配置(145c****)",
     "天行数据·财经/国内",
     "GDELT·商业航天产业政策与进展",
+    "GDELT·新能源产业政策与进展",
     "GDELT·医药行业产业政策与进展",
     "GDELT·消费产业政策与进展",
     "GDELT·其它重大政策及事件"
@@ -22,50 +23,43 @@
       "name": "商业航天产业政策与进展",
       "items": [
         {
-          "title": "天宫寄回“奋斗、幸福”礼包 航天合作结出新成果",
+          "title": "珠海航展将有哪些低空经济新亮点 跨境低空出行方案亮相",
           "src": "中华国内",
-          "url": "https://news.china.com/domestic/945/20261202/49926773.html",
-          "date": "12月2日",
+          "url": "https://news.china.com/socialgd/10000169/20261203/49932846.html",
+          "date": "12月3日",
           "desc": "",
           "dom": true
-        },
-        {
-          "title": "China CERES - 2 rocket returns to flight , placing four satellites into orbit",
-          "src": "globaltimes.cn",
-          "url": "https://www.globaltimes.cn/page/202611/1373836.shtml",
-          "date": "11月7日",
-          "desc": "",
-          "dom": true
-        },
-        {
-          "title": "Kinetica - 1 successfully launches 9 satellites as China completes 6 orbital launches in 6 days",
-          "src": "globaltimes.cn",
-          "url": "https://www.globaltimes.cn/page/202609/1370940.shtml",
-          "date": "9月20日",
-          "desc": "",
-          "dom": true
-        },
-        {
-          "title": "China Long March rockets carry forward historic grit for new space exploration",
-          "src": "globaltimes.cn",
-          "url": "https://www.globaltimes.cn/page/202610/1372503.shtml",
-          "date": "10月18日",
-          "desc": "",
-          "dom": true
-        },
-        {
-          "title": "Prediction : 2 Space Stocks That Could Join SpaceX and Rocket Lab in the Nasdaq - 100 by 2030",
-          "src": "fool.com",
-          "url": "https://www.fool.com/investing/2026/10/02/prediction-2-space-stocks-that-could-join-spacex-i/",
-          "date": "10月2日",
-          "desc": "",
-          "dom": false
         }
       ]
     },
     {
       "name": "新能源产业政策与进展",
-      "items": []
+      "items": [
+        {
+          "title": "Ganfeng Lithium Net profit for first three quarters surged 195 times year - on - year",
+          "src": "autonews.gasgoo.com",
+          "url": "https://autonews.gasgoo.com/articles/ev/ganfeng-lithium-net-profit-for-first-three-quarters-surged-195-times-year-on-year-2111353166137802752",
+          "date": "10月17日",
+          "desc": "",
+          "dom": true
+        },
+        {
+          "title": "Energy storage driving global green transition",
+          "src": "europe.chinadaily.com.cn",
+          "url": "http://europe.chinadaily.com.cn/a/202610/17/WS6ad2ae71e4b06d4aa0563473.html",
+          "date": "10月17日",
+          "desc": "",
+          "dom": true
+        },
+        {
+          "title": "Global Battery Electrolyte Market to Reach USD 50 . 98 Bn . by 2034 as EV Expansion , Grid - Scale Energy Storage and Next - Generation Battery Technologies Accelerate Demand Maximize Market Research Reports",
+          "src": "prnewswire.com",
+          "url": "https://www.prnewswire.com/news-releases/global-battery-electrolyte-market-to-reach-usd-50-98-bn-by-2034-as-ev-expansion-grid-scale-energy-storage-and-next-generation-battery-technologies-accelerate-demand-maximize-market-research-reports-302894415.html",
+          "date": "9月30日",
+          "desc": "",
+          "dom": false
+        }
+      ]
     },
     {
       "name": "医药行业产业政策与进展",
@@ -100,11 +94,11 @@
       "name": "消费产业政策与进展",
       "items": [
         {
-          "title": "出口大涨65% 中国汽车要“换个活法”",
-          "src": "中国日报财经",
-          "url": "//caijing.chinadaily.com.cn/a/202612/02/WS6b0f8176e4b0e14252fcec6e.html",
-          "date": "12月2日",
-          "desc": "2026-12-0210:21",
+          "title": "10月汽车商品进出口314.5亿美元 环比下降同比增长显著",
+          "src": "中华国内",
+          "url": "https://news.china.com/socialgd/10000169/20261203/49932831.html",
+          "date": "12月3日",
+          "desc": "",
           "dom": true
         }
       ]
@@ -113,35 +107,35 @@
       "name": "其它重大政策及事件",
       "items": [
         {
-          "title": "央行这两部新规，将如何影响你的“钱袋子”",
+          "title": "C财经 | 这届电影院，正靠“不放电影”回血",
           "src": "中国日报财经",
-          "url": "//caijing.chinadaily.com.cn/a/202612/02/WS6b0f81bae4b0e14252fcec75.html",
-          "date": "12月2日",
-          "desc": "2026-12-0210:25",
+          "url": "//caijing.chinadaily.com.cn/a/202612/03/WS6b10d72ce4b0e14252fcf0de.html",
+          "date": "12月3日",
+          "desc": "一张电影票，以前只能看一部电影，现在还能体验一段本来不属于电影的时间。2026-12-0310:42",
           "dom": true
         },
         {
-          "title": "C财经｜AI 狂欢，继续？",
+          "title": "中央企业创新联合体增至32个 涉机器人等领域",
           "src": "中国日报财经",
-          "url": "//caijing.chinadaily.com.cn/a/202611/27/WS6b0cce1fe4b0e14252fce22e.html",
-          "date": "11月27日",
-          "desc": "科技巨头们在AI上的“下注”，能否沉淀为真金白银的回报与现金流，市场仍在多重不确定因素中迟疑观望。2026-11-2720:00",
+          "url": "//caijing.chinadaily.com.cn/a/202612/03/WS6b10d02de4b0e14252fcf06c.html",
+          "date": "12月3日",
+          "desc": "2026-12-0310:07",
           "dom": true
         },
         {
-          "title": "C财经｜算法入局，“黑五”迭代",
+          "title": "国常会首提“国家队”，释放了什么信号？",
           "src": "中国日报财经",
-          "url": "//caijing.chinadaily.com.cn/a/202612/01/WS6b0e3f6ce4b0e14252fce8a8.html",
-          "date": "12月1日",
-          "desc": "AI工具成为美国消费者比价、种草的新利器。2026-12-0111:30",
+          "url": "//caijing.chinadaily.com.cn/a/202612/03/WS6b10d033e4b0e14252fcf06d.html",
+          "date": "12月3日",
+          "desc": "2026-12-0310:12",
           "dom": true
         },
         {
-          "title": "C财经 | 1 万块一台 “外卖战车”？张雪机车为何盯上骑手群体",
+          "title": "12306上线新功能，网友：“不要静音车厢”终于可以选了！",
           "src": "中国日报财经",
-          "url": "//caijing.chinadaily.com.cn/a/202611/26/WS6b07a572e4b0e14252fcd906.html",
-          "date": "11月26日",
-          "desc": "从世界超级摩托车锦标赛（WSBK）领奖台到外卖站点，一台明年才亮相的电摩，先在评论区被算了一笔账。2026-11-2611:20",
+          "url": "//caijing.chinadaily.com.cn/a/202612/03/WS6b10d11fe4b0e14252fcf08e.html",
+          "date": "12月3日",
+          "desc": "2026-12-0310:16",
           "dom": true
         }
       ]
