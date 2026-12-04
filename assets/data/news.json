@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-03 13:57 UTC",
+  "updated": "2026-12-04 09:19 UTC",
   "offline": false,
   "sources": [
     "✅ 天行KEY已配置(145c****)",
@@ -21,6 +21,14 @@
     ],
     "海外FDA与全球进展": [
       {
+        "title": "FDA Grants Accelerated Approval to Velexbru for Relapsed PCNSL",
+        "src": "curetoday.com",
+        "url": "https://www.curetoday.com/view/fda-grants-accelerated-approval-to-velexbru-for-relapsed-pcnsl",
+        "date": "12月3日",
+        "desc": "",
+        "dom": false
+      },
+      {
         "title": "FDA Approves First Treatment for MCT8 Deficiency",
         "src": "fda.gov",
         "url": "https://www.fda.gov/news-events/press-announcements/fda-approves-first-treatment-mct8-deficiency",
@@ -35,22 +43,14 @@
         "date": "9月23日",
         "desc": "",
         "dom": false
-      },
-      {
-        "title": "FDA Approves Novel Treatment for Coronary ISR",
-        "src": "dicardiology.com",
-        "url": "https://www.dicardiology.com/content/fda-approves-novel-treatment-coronary-isr",
-        "date": "9月24日",
-        "desc": "",
-        "dom": false
       }
     ],
     "政策/医保/行业": [
       {
-        "title": "三甲医生回应于谦墓前摆满止咳片 穿越时空的敬意",
+        "title": "医生跪地救心脏骤停患者 医者仁心临危救人",
         "src": "中华国内",
-        "url": "https://news.china.com/socialgd/10000169/20261203/49932825.html",
-        "date": "12月3日",
+        "url": "https://news.china.com/socialgd/10000169/20261204/50002815.html",
+        "date": "12月4日",
         "desc": "",
         "dom": true
       }

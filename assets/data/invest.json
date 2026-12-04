@@ -1,19 +1,27 @@
 {
-  "updated": "2026-12-03 13:57 UTC",
+  "updated": "2026-12-04 09:19 UTC",
   "offline": false,
   "sources": [
     "✅ 天行KEY已配置(145c****)",
     "天行数据·财经/国内",
+    "GDELT·昨日美股等国外股市表现",
     "GDELT·商业航天产业政策与进展",
-    "GDELT·新能源产业政策与进展",
-    "GDELT·医药行业产业政策与进展",
     "GDELT·消费产业政策与进展",
     "GDELT·其它重大政策及事件"
   ],
   "modules": [
     {
       "name": "昨日美股等国外股市表现",
-      "items": []
+      "items": [
+        {
+          "title": "美股即将通宵！更快价格发现，还是更快风险传导？",
+          "src": "中国日报财经",
+          "url": "//caijing.chinadaily.com.cn/a/202612/04/WS6b121c6ee4b0e14252fcf41c.html",
+          "date": "12月4日",
+          "desc": "2026-12-0409:49",
+          "dom": true
+        }
+      ]
     },
     {
       "name": "半导体产业政策与进展及风险",
@@ -23,81 +31,79 @@
       "name": "商业航天产业政策与进展",
       "items": [
         {
-          "title": "珠海航展将有哪些低空经济新亮点 跨境低空出行方案亮相",
-          "src": "中华国内",
-          "url": "https://news.china.com/socialgd/10000169/20261203/49932846.html",
-          "date": "12月3日",
+          "title": "China CERES - 2 rocket returns to flight , placing four satellites into orbit",
+          "src": "globaltimes.cn",
+          "url": "https://www.globaltimes.cn/page/202611/1373836.shtml",
+          "date": "11月7日",
           "desc": "",
           "dom": true
+        },
+        {
+          "title": "Kinetica - 1 successfully launches 9 satellites as China completes 6 orbital launches in 6 days",
+          "src": "globaltimes.cn",
+          "url": "https://www.globaltimes.cn/page/202609/1370940.shtml",
+          "date": "9月20日",
+          "desc": "",
+          "dom": true
+        },
+        {
+          "title": "China Long March rockets carry forward historic grit for new space exploration",
+          "src": "globaltimes.cn",
+          "url": "https://www.globaltimes.cn/page/202610/1372503.shtml",
+          "date": "10月18日",
+          "desc": "",
+          "dom": true
+        },
+        {
+          "title": "China launches 28th batch of internet satellites from Hainan",
+          "src": "thenews.com.pk",
+          "url": "https://www.thenews.com.pk/latest/1421238-china-launches-28th-batch-of-internet-satellites-from-hainan",
+          "date": "10月25日",
+          "desc": "",
+          "dom": true
+        },
+        {
+          "title": "Prediction : 2 Space Stocks That Could Join SpaceX and Rocket Lab in the Nasdaq - 100 by 2030",
+          "src": "fool.com",
+          "url": "https://www.fool.com/investing/2026/10/02/prediction-2-space-stocks-that-could-join-spacex-i/",
+          "date": "10月2日",
+          "desc": "",
+          "dom": false
         }
       ]
     },
     {
       "name": "新能源产业政策与进展",
-      "items": [
-        {
-          "title": "Ganfeng Lithium Net profit for first three quarters surged 195 times year - on - year",
-          "src": "autonews.gasgoo.com",
-          "url": "https://autonews.gasgoo.com/articles/ev/ganfeng-lithium-net-profit-for-first-three-quarters-surged-195-times-year-on-year-2111353166137802752",
-          "date": "10月17日",
-          "desc": "",
-          "dom": true
-        },
-        {
-          "title": "Energy storage driving global green transition",
-          "src": "europe.chinadaily.com.cn",
-          "url": "http://europe.chinadaily.com.cn/a/202610/17/WS6ad2ae71e4b06d4aa0563473.html",
-          "date": "10月17日",
-          "desc": "",
-          "dom": true
-        },
-        {
-          "title": "Global Battery Electrolyte Market to Reach USD 50 . 98 Bn . by 2034 as EV Expansion , Grid - Scale Energy Storage and Next - Generation Battery Technologies Accelerate Demand Maximize Market Research Reports",
-          "src": "prnewswire.com",
-          "url": "https://www.prnewswire.com/news-releases/global-battery-electrolyte-market-to-reach-usd-50-98-bn-by-2034-as-ev-expansion-grid-scale-energy-storage-and-next-generation-battery-technologies-accelerate-demand-maximize-market-research-reports-302894415.html",
-          "date": "9月30日",
-          "desc": "",
-          "dom": false
-        }
-      ]
+      "items": []
     },
     {
       "name": "医药行业产业政策与进展",
-      "items": [
-        {
-          "title": "The Race for the Next Big Weight - Loss Drug Is On and China Wants In",
-          "src": "hindustantimes.com",
-          "url": "https://www.hindustantimes.com/world-news/the-race-for-the-next-big-weight-loss-drug-is-on-and-china-wants-in-101789117958664.html",
-          "date": "9月11日",
-          "desc": "",
-          "dom": true
-        },
-        {
-          "title": "The race for the next big weight - loss drug is on and China wants in",
-          "src": "livemint.com",
-          "url": "https://www.livemint.com/global/the-race-for-the-next-big-weight-loss-drug-is-on-and-china-wants-in-11789089503857.html",
-          "date": "9月11日",
-          "desc": "",
-          "dom": true
-        },
-        {
-          "title": "India biotech start - ups need patient capital to drive novel drug innovation , industry leaders say",
-          "src": "thehindubusinessline.com",
-          "url": "https://www.thehindubusinessline.com/companies/indias-biotech-start-ups-need-patient-capital-to-drive-novel-drug-innovation-industry-leaders-say/article71487718.ece",
-          "date": "9月20日",
-          "desc": "",
-          "dom": false
-        }
-      ]
+      "items": []
     },
     {
       "name": "消费产业政策与进展",
       "items": [
         {
-          "title": "10月汽车商品进出口314.5亿美元 环比下降同比增长显著",
-          "src": "中华国内",
-          "url": "https://news.china.com/socialgd/10000169/20261203/49932831.html",
-          "date": "12月3日",
+          "title": "From barbecue to immersive theater , diverse consumption scenarios bring new vitality to China consumer market",
+          "src": "china.org.cn",
+          "url": "http://www.china.org.cn/2026-09/25/content_118712917.shtml",
+          "date": "9月25日",
+          "desc": "",
+          "dom": true
+        },
+        {
+          "title": "( China Economic Roundtable ) Service consumption outpaces goods as China consumer market enters new stage : experts",
+          "src": "bignewsnetwork.com",
+          "url": "http://www.bignewsnetwork.com/news/279328015/china-economic-roundtable-service-consumption-outpaces-goods-as-china-consumer-market-enters-new-stage-experts",
+          "date": "9月24日",
+          "desc": "",
+          "dom": true
+        },
+        {
+          "title": "China Consumer Stocks Near Decade Lows as AI Shares Surge",
+          "src": "econotimes.com",
+          "url": "http://www.econotimes.com/China-Consumer-Stocks-Near-Decade-Lows-as-AI-Shares-Surge-1753152",
+          "date": "9月27日",
           "desc": "",
           "dom": true
         }
@@ -107,35 +113,35 @@
       "name": "其它重大政策及事件",
       "items": [
         {
+          "title": "年内基金发行观察：规模破万亿元 数量创近年新高",
+          "src": "中国日报财经",
+          "url": "//caijing.chinadaily.com.cn/a/202612/04/WS6b121bbce4b0e14252fcf413.html",
+          "date": "12月4日",
+          "desc": "2026-12-0409:46",
+          "dom": true
+        },
+        {
+          "title": "国家发展改革委向民营企业公开推介46个投资项目",
+          "src": "中国日报财经",
+          "url": "//caijing.chinadaily.com.cn/a/202612/04/WS6b121bc0e4b0e14252fcf414.html",
+          "date": "12月4日",
+          "desc": "2026-12-0409:46",
+          "dom": true
+        },
+        {
+          "title": "荷兰首相批评美国拟进一步限制阿斯麦对华出口",
+          "src": "中国日报财经",
+          "url": "//caijing.chinadaily.com.cn/a/202612/04/WS6b121c8ae4b0e14252fcf41e.html",
+          "date": "12月4日",
+          "desc": "2026-12-0409:50",
+          "dom": true
+        },
+        {
           "title": "C财经 | 这届电影院，正靠“不放电影”回血",
           "src": "中国日报财经",
           "url": "//caijing.chinadaily.com.cn/a/202612/03/WS6b10d72ce4b0e14252fcf0de.html",
           "date": "12月3日",
           "desc": "一张电影票，以前只能看一部电影，现在还能体验一段本来不属于电影的时间。2026-12-0310:42",
-          "dom": true
-        },
-        {
-          "title": "中央企业创新联合体增至32个 涉机器人等领域",
-          "src": "中国日报财经",
-          "url": "//caijing.chinadaily.com.cn/a/202612/03/WS6b10d02de4b0e14252fcf06c.html",
-          "date": "12月3日",
-          "desc": "2026-12-0310:07",
-          "dom": true
-        },
-        {
-          "title": "国常会首提“国家队”，释放了什么信号？",
-          "src": "中国日报财经",
-          "url": "//caijing.chinadaily.com.cn/a/202612/03/WS6b10d033e4b0e14252fcf06d.html",
-          "date": "12月3日",
-          "desc": "2026-12-0310:12",
-          "dom": true
-        },
-        {
-          "title": "12306上线新功能，网友：“不要静音车厢”终于可以选了！",
-          "src": "中国日报财经",
-          "url": "//caijing.chinadaily.com.cn/a/202612/03/WS6b10d11fe4b0e14252fcf08e.html",
-          "date": "12月3日",
-          "desc": "2026-12-0310:16",
           "dom": true
         }
       ]
