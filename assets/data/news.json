@@ -1,45 +1,35 @@
 {
-  "updated": "2026-12-05 04:51 UTC",
+  "updated": "2026-12-05 14:46 UTC",
   "offline": false,
   "sources": [
     "✅ 天行KEY已配置(145c****)",
     "天行数据·健康/国内",
-    "GDELT·国内新药/临床/科研",
     "GDELT·海外FDA与全球进展"
   ],
   "grouped": {
-    "国内新药/临床/科研": [
-      {
-        "title": "IASO Bio Announces NMPA IND Approval for IASO208 , Advancing Its In Vivo CAR - T Platform into Synchronized U . S .- China Clinical Development",
-        "src": "prnewswire.com",
-        "url": "https://www.prnewswire.com/news-releases/iaso-bio-announces-nmpa-ind-approval-for-iaso208-advancing-its-in-vivo-car-t-platform-into-synchronized-uschina-clinical-development-302935962.html",
-        "date": "11月11日",
-        "desc": "",
-        "dom": true
-      }
-    ],
+    "国内新药/临床/科研": [],
     "海外FDA与全球进展": [
       {
-        "title": "FDA Grants Accelerated Approval to Velexbru for Relapsed PCNSL",
-        "src": "curetoday.com",
-        "url": "https://www.curetoday.com/view/fda-grants-accelerated-approval-to-velexbru-for-relapsed-pcnsl",
-        "date": "12月3日",
+        "title": "Dr . Falk Pharma and Renexxion Reach Alignment with FDA and EMA on Phase 3 Program for Naronapride in Gastroparesis",
+        "src": "manilatimes.net",
+        "url": "https://www.manilatimes.net/2026/10/21/tmt-newswire/globenewswire/dr-falk-pharma-and-renexxion-reach-alignment-with-fda-and-ema-on-phase-3-program-for-naronapride-in-gastroparesis/2450778",
+        "date": "10月21日",
         "desc": "",
         "dom": false
       },
       {
-        "title": "FDA Approves First Treatment for MCT8 Deficiency",
-        "src": "fda.gov",
-        "url": "https://www.fda.gov/news-events/press-announcements/fda-approves-first-treatment-mct8-deficiency",
-        "date": "9月28日",
+        "title": "EMA Upholds Rejection of Posttransplant Complication Drug",
+        "src": "medscape.com",
+        "url": "https://www.medscape.com/viewarticle/ema-upholds-rejection-posttransplant-complication-drug-2026a10013l6",
+        "date": "10月21日",
         "desc": "",
         "dom": false
       },
       {
-        "title": "FDA OKs Lyrfigtu for previously treated bile duct cancer",
-        "src": "healio.com",
-        "url": "https://www.healio.com/news/hematology-oncology/20260923/lyrfigtu-gains-fda-approval-for-previously-treated-cholangiocarcinoma-with-fgfr2-mutation",
-        "date": "9月23日",
+        "title": "Zensar , HCL Technologies rebounded from 100 - month EMA support , says analyst",
+        "src": "business-standard.com",
+        "url": "https://www.business-standard.com/markets/news/zensar-hcl-technologies-rebounded-from-100-month-ema-support-says-analyst-126101600472_1.html",
+        "date": "10月16日",
         "desc": "",
         "dom": false
       }
