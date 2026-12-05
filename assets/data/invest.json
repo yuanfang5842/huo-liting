@@ -1,13 +1,11 @@
 {
-  "updated": "2026-12-04 19:57 UTC",
+  "updated": "2026-12-05 04:51 UTC",
   "offline": false,
   "sources": [
     "✅ 天行KEY已配置(145c****)",
     "天行数据·财经/国内",
     "GDELT·昨日美股等国外股市表现",
-    "GDELT·新能源产业政策与进展",
-    "GDELT·医药行业产业政策与进展",
-    "GDELT·消费产业政策与进展",
+    "GDELT·半导体产业政策与进展及风险",
     "GDELT·其它重大政策及事件"
   ],
   "modules": [
@@ -26,7 +24,32 @@
     },
     {
       "name": "半导体产业政策与进展及风险",
-      "items": []
+      "items": [
+        {
+          "title": "China chip push gains momentum as breakthroughs spread from manufacturing to AI processors",
+          "src": "globaltimes.cn",
+          "url": "https://www.globaltimes.cn/page/202609/1371061.shtml",
+          "date": "9月21日",
+          "desc": "",
+          "dom": true
+        },
+        {
+          "title": "Another Semiconductor Project Breaks Ground in Guangzhou Huangpu District",
+          "src": "autonews.gasgoo.com",
+          "url": "https://autonews.gasgoo.com/articles/market-industry/another-semiconductor-project-breaks-ground-in-guangzhous-huangpu-district-2105232045495508993",
+          "date": "9月30日",
+          "desc": "",
+          "dom": true
+        },
+        {
+          "title": "Elon Musk says ASML and other critical semiconductor equipment suppliers will expedite shipments to Terafab facility targets volume chip production by Q3 - Q4 , 2028 , in  highly aspirational  timeline",
+          "src": "tomshardware.com",
+          "url": "https://www.tomshardware.com/tech-industry/semiconductors/elon-musk-says-asml-and-other-critical-semiconductor-equipment-suppliers-will-expedite-shipments-to-terafab-facility-targets-volume-chip-production-by-q3-q4-2028-in-highly-aspirational-timeline",
+          "date": "10月21日",
+          "desc": "",
+          "dom": false
+        }
+      ]
     },
     {
       "name": "商业航天产业政策与进展",
@@ -34,90 +57,15 @@
     },
     {
       "name": "新能源产业政策与进展",
-      "items": [
-        {
-          "title": "Ganfeng Lithium Net profit for first three quarters surged 195 times year - on - year",
-          "src": "autonews.gasgoo.com",
-          "url": "https://autonews.gasgoo.com/articles/ev/ganfeng-lithium-net-profit-for-first-three-quarters-surged-195-times-year-on-year-2111353166137802752",
-          "date": "10月17日",
-          "desc": "",
-          "dom": true
-        },
-        {
-          "title": "Energy storage driving global green transition",
-          "src": "europe.chinadaily.com.cn",
-          "url": "http://europe.chinadaily.com.cn/a/202610/17/WS6ad2ae71e4b06d4aa0563473.html",
-          "date": "10月17日",
-          "desc": "",
-          "dom": true
-        },
-        {
-          "title": "Global Battery Electrolyte Market to Reach USD 50 . 98 Bn . by 2034 as EV Expansion , Grid - Scale Energy Storage and Next - Generation Battery Technologies Accelerate Demand Maximize Market Research Reports",
-          "src": "prnewswire.com",
-          "url": "https://www.prnewswire.com/news-releases/global-battery-electrolyte-market-to-reach-usd-50-98-bn-by-2034-as-ev-expansion-grid-scale-energy-storage-and-next-generation-battery-technologies-accelerate-demand-maximize-market-research-reports-302894415.html",
-          "date": "9月30日",
-          "desc": "",
-          "dom": false
-        }
-      ]
+      "items": []
     },
     {
       "name": "医药行业产业政策与进展",
-      "items": [
-        {
-          "title": "The Race for the Next Big Weight - Loss Drug Is On and China Wants In",
-          "src": "hindustantimes.com",
-          "url": "https://www.hindustantimes.com/world-news/the-race-for-the-next-big-weight-loss-drug-is-on-and-china-wants-in-101789117958664.html",
-          "date": "9月11日",
-          "desc": "",
-          "dom": true
-        },
-        {
-          "title": "The race for the next big weight - loss drug is on and China wants in",
-          "src": "livemint.com",
-          "url": "https://www.livemint.com/global/the-race-for-the-next-big-weight-loss-drug-is-on-and-china-wants-in-11789089503857.html",
-          "date": "9月11日",
-          "desc": "",
-          "dom": true
-        },
-        {
-          "title": "India biotech start - ups need patient capital to drive novel drug innovation , industry leaders say",
-          "src": "thehindubusinessline.com",
-          "url": "https://www.thehindubusinessline.com/companies/indias-biotech-start-ups-need-patient-capital-to-drive-novel-drug-innovation-industry-leaders-say/article71487718.ece",
-          "date": "9月20日",
-          "desc": "",
-          "dom": false
-        }
-      ]
+      "items": []
     },
     {
       "name": "消费产业政策与进展",
-      "items": [
-        {
-          "title": "From barbecue to immersive theater , diverse consumption scenarios bring new vitality to China consumer market",
-          "src": "china.org.cn",
-          "url": "http://www.china.org.cn/2026-09/25/content_118712917.shtml",
-          "date": "9月25日",
-          "desc": "",
-          "dom": true
-        },
-        {
-          "title": "( China Economic Roundtable ) Service consumption outpaces goods as China consumer market enters new stage : experts",
-          "src": "bignewsnetwork.com",
-          "url": "http://www.bignewsnetwork.com/news/279328015/china-economic-roundtable-service-consumption-outpaces-goods-as-china-consumer-market-enters-new-stage-experts",
-          "date": "9月24日",
-          "desc": "",
-          "dom": true
-        },
-        {
-          "title": "China Consumer Stocks Near Decade Lows as AI Shares Surge",
-          "src": "econotimes.com",
-          "url": "http://www.econotimes.com/China-Consumer-Stocks-Near-Decade-Lows-as-AI-Shares-Surge-1753152",
-          "date": "9月27日",
-          "desc": "",
-          "dom": true
-        }
-      ]
+      "items": []
     },
     {
       "name": "其它重大政策及事件",
