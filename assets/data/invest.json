@@ -1,13 +1,11 @@
 {
-  "updated": "2026-12-06 14:45 UTC",
+  "updated": "2026-12-06 23:40 UTC",
   "offline": false,
   "sources": [
     "✅ 天行KEY已配置(145c****)",
     "天行数据·财经/国内",
     "GDELT·昨日美股等国外股市表现",
-    "GDELT·商业航天产业政策与进展",
-    "GDELT·新能源产业政策与进展",
-    "GDELT·医药行业产业政策与进展",
+    "GDELT·半导体产业政策与进展及风险",
     "GDELT·其它重大政策及事件"
   ],
   "modules": [
@@ -26,94 +24,44 @@
     },
     {
       "name": "半导体产业政策与进展及风险",
-      "items": []
+      "items": [
+        {
+          "title": "China chip push gains momentum as breakthroughs spread from manufacturing to AI processors",
+          "src": "globaltimes.cn",
+          "url": "https://www.globaltimes.cn/page/202609/1371061.shtml",
+          "date": "9月21日",
+          "desc": "",
+          "dom": true
+        },
+        {
+          "title": "Another Semiconductor Project Breaks Ground in Guangzhou Huangpu District",
+          "src": "autonews.gasgoo.com",
+          "url": "https://autonews.gasgoo.com/articles/market-industry/another-semiconductor-project-breaks-ground-in-guangzhous-huangpu-district-2105232045495508993",
+          "date": "9月30日",
+          "desc": "",
+          "dom": true
+        },
+        {
+          "title": "Elon Musk says ASML and other critical semiconductor equipment suppliers will expedite shipments to Terafab facility targets volume chip production by Q3 - Q4 , 2028 , in  highly aspirational  timeline",
+          "src": "tomshardware.com",
+          "url": "https://www.tomshardware.com/tech-industry/semiconductors/elon-musk-says-asml-and-other-critical-semiconductor-equipment-suppliers-will-expedite-shipments-to-terafab-facility-targets-volume-chip-production-by-q3-q4-2028-in-highly-aspirational-timeline",
+          "date": "10月21日",
+          "desc": "",
+          "dom": false
+        }
+      ]
     },
     {
       "name": "商业航天产业政策与进展",
-      "items": [
-        {
-          "title": "China CERES - 2 rocket returns to flight , placing four satellites into orbit",
-          "src": "globaltimes.cn",
-          "url": "https://www.globaltimes.cn/page/202611/1373836.shtml",
-          "date": "11月7日",
-          "desc": "",
-          "dom": true
-        },
-        {
-          "title": "Kinetica - 1 successfully launches 9 satellites as China completes 6 orbital launches in 6 days",
-          "src": "globaltimes.cn",
-          "url": "https://www.globaltimes.cn/page/202609/1370940.shtml",
-          "date": "9月20日",
-          "desc": "",
-          "dom": true
-        },
-        {
-          "title": "China Long March rockets carry forward historic grit for new space exploration",
-          "src": "globaltimes.cn",
-          "url": "https://www.globaltimes.cn/page/202610/1372503.shtml",
-          "date": "10月18日",
-          "desc": "",
-          "dom": true
-        },
-        {
-          "title": "China launches 28th batch of internet satellites from Hainan",
-          "src": "thenews.com.pk",
-          "url": "https://www.thenews.com.pk/latest/1421238-china-launches-28th-batch-of-internet-satellites-from-hainan",
-          "date": "10月25日",
-          "desc": "",
-          "dom": true
-        },
-        {
-          "title": "Prediction : 2 Space Stocks That Could Join SpaceX and Rocket Lab in the Nasdaq - 100 by 2030",
-          "src": "fool.com",
-          "url": "https://www.fool.com/investing/2026/10/02/prediction-2-space-stocks-that-could-join-spacex-i/",
-          "date": "10月2日",
-          "desc": "",
-          "dom": false
-        }
-      ]
+      "items": []
     },
     {
       "name": "新能源产业政策与进展",
-      "items": [
-        {
-          "title": "Ganfeng Lithium Net profit for first three quarters surged 195 times year - on - year",
-          "src": "autonews.gasgoo.com",
-          "url": "https://autonews.gasgoo.com/articles/ev/ganfeng-lithium-net-profit-for-first-three-quarters-surged-195-times-year-on-year-2111353166137802752",
-          "date": "10月17日",
-          "desc": "",
-          "dom": true
-        },
-        {
-          "title": "Energy storage driving global green transition",
-          "src": "europe.chinadaily.com.cn",
-          "url": "http://europe.chinadaily.com.cn/a/202610/17/WS6ad2ae71e4b06d4aa0563473.html",
-          "date": "10月17日",
-          "desc": "",
-          "dom": true
-        },
-        {
-          "title": "Global Battery Electrolyte Market to Reach USD 50 . 98 Bn . by 2034 as EV Expansion , Grid - Scale Energy Storage and Next - Generation Battery Technologies Accelerate Demand Maximize Market Research Reports",
-          "src": "prnewswire.com",
-          "url": "https://www.prnewswire.com/news-releases/global-battery-electrolyte-market-to-reach-usd-50-98-bn-by-2034-as-ev-expansion-grid-scale-energy-storage-and-next-generation-battery-technologies-accelerate-demand-maximize-market-research-reports-302894415.html",
-          "date": "9月30日",
-          "desc": "",
-          "dom": false
-        }
-      ]
+      "items": []
     },
     {
       "name": "医药行业产业政策与进展",
-      "items": [
-        {
-          "title": "India biotech start - ups need patient capital to drive novel drug innovation , industry leaders say",
-          "src": "thehindubusinessline.com",
-          "url": "https://www.thehindubusinessline.com/companies/indias-biotech-start-ups-need-patient-capital-to-drive-novel-drug-innovation-industry-leaders-say/article71487718.ece",
-          "date": "9月20日",
-          "desc": "",
-          "dom": false
-        }
-      ]
+      "items": []
     },
     {
       "name": "消费产业政策与进展",
