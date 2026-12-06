@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-05 23:30 UTC",
+  "updated": "2026-12-06 04:27 UTC",
   "offline": false,
   "sources": [
     "✅ 天行KEY已配置(145c****)",
@@ -10,36 +10,20 @@
   "grouped": {
     "国内新药/临床/科研": [
       {
-        "title": "IASO Bio Announces NMPA IND Approval for IASO208 , Advancing Its In Vivo CAR - T Platform into Synchronized U . S .- China Clinical Development",
-        "src": "prnewswire.com",
-        "url": "https://www.prnewswire.com/news-releases/iaso-bio-announces-nmpa-ind-approval-for-iaso208-advancing-its-in-vivo-car-t-platform-into-synchronized-uschina-clinical-development-302935962.html",
-        "date": "11月11日",
+        "title": "Move Aside , Moderna : This mRNA Stock Is Sitting on a Cash Pile and a Deep Cancer Pipeline",
+        "src": "aol.com",
+        "url": "https://www.aol.com/articles/move-aside-moderna-mrna-stock-164300000.html",
+        "date": "10月17日",
         "desc": "",
-        "dom": true
+        "dom": false
       }
     ],
     "海外FDA与全球进展": [
       {
-        "title": "FDA Grants Accelerated Approval to Velexbru for Relapsed PCNSL",
-        "src": "curetoday.com",
-        "url": "https://www.curetoday.com/view/fda-grants-accelerated-approval-to-velexbru-for-relapsed-pcnsl",
-        "date": "12月3日",
-        "desc": "",
-        "dom": false
-      },
-      {
-        "title": "FDA Approves First Treatment for MCT8 Deficiency",
-        "src": "fda.gov",
-        "url": "https://www.fda.gov/news-events/press-announcements/fda-approves-first-treatment-mct8-deficiency",
+        "title": "SOT106 Lands Dual FDA Designations for Osteosarcoma and Soft Tissue Sarcoma",
+        "src": "onclive.com",
+        "url": "https://www.onclive.com/view/sot106-lands-dual-fda-designations-for-osteosarcoma-and-soft-tissue-sarcoma",
         "date": "9月28日",
-        "desc": "",
-        "dom": false
-      },
-      {
-        "title": "FDA OKs Lyrfigtu for previously treated bile duct cancer",
-        "src": "healio.com",
-        "url": "https://www.healio.com/news/hematology-oncology/20260923/lyrfigtu-gains-fda-approval-for-previously-treated-cholangiocarcinoma-with-fgfr2-mutation",
-        "date": "9月23日",
         "desc": "",
         "dom": false
       }
