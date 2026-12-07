@@ -1,11 +1,12 @@
 {
-  "updated": "2026-12-06 23:40 UTC",
+  "updated": "2026-12-07 04:48 UTC",
   "offline": false,
   "sources": [
     "✅ 天行KEY已配置(145c****)",
     "天行数据·财经/国内",
     "GDELT·昨日美股等国外股市表现",
-    "GDELT·半导体产业政策与进展及风险",
+    "GDELT·新能源产业政策与进展",
+    "GDELT·消费产业政策与进展",
     "GDELT·其它重大政策及事件"
   ],
   "modules": [
@@ -24,32 +25,7 @@
     },
     {
       "name": "半导体产业政策与进展及风险",
-      "items": [
-        {
-          "title": "China chip push gains momentum as breakthroughs spread from manufacturing to AI processors",
-          "src": "globaltimes.cn",
-          "url": "https://www.globaltimes.cn/page/202609/1371061.shtml",
-          "date": "9月21日",
-          "desc": "",
-          "dom": true
-        },
-        {
-          "title": "Another Semiconductor Project Breaks Ground in Guangzhou Huangpu District",
-          "src": "autonews.gasgoo.com",
-          "url": "https://autonews.gasgoo.com/articles/market-industry/another-semiconductor-project-breaks-ground-in-guangzhous-huangpu-district-2105232045495508993",
-          "date": "9月30日",
-          "desc": "",
-          "dom": true
-        },
-        {
-          "title": "Elon Musk says ASML and other critical semiconductor equipment suppliers will expedite shipments to Terafab facility targets volume chip production by Q3 - Q4 , 2028 , in  highly aspirational  timeline",
-          "src": "tomshardware.com",
-          "url": "https://www.tomshardware.com/tech-industry/semiconductors/elon-musk-says-asml-and-other-critical-semiconductor-equipment-suppliers-will-expedite-shipments-to-terafab-facility-targets-volume-chip-production-by-q3-q4-2028-in-highly-aspirational-timeline",
-          "date": "10月21日",
-          "desc": "",
-          "dom": false
-        }
-      ]
+      "items": []
     },
     {
       "name": "商业航天产业政策与进展",
@@ -57,7 +33,16 @@
     },
     {
       "name": "新能源产业政策与进展",
-      "items": []
+      "items": [
+        {
+          "title": "我国海上风电累计装机容量占全球比重过半",
+          "src": "中国日报财经",
+          "url": "//caijing.chinadaily.com.cn/a/202612/07/WS6b16137ce4b0e14252fcf8ac.html",
+          "date": "12月7日",
+          "desc": "2026-12-0709:59",
+          "dom": true
+        }
+      ]
     },
     {
       "name": "医药行业产业政策与进展",
@@ -65,41 +50,66 @@
     },
     {
       "name": "消费产业政策与进展",
-      "items": []
+      "items": [
+        {
+          "title": "From barbecue to immersive theater , diverse consumption scenarios bring new vitality to China consumer market",
+          "src": "china.org.cn",
+          "url": "http://www.china.org.cn/2026-09/25/content_118712917.shtml",
+          "date": "9月25日",
+          "desc": "",
+          "dom": true
+        },
+        {
+          "title": "( China Economic Roundtable ) Service consumption outpaces goods as China consumer market enters new stage : experts",
+          "src": "bignewsnetwork.com",
+          "url": "http://www.bignewsnetwork.com/news/279328015/china-economic-roundtable-service-consumption-outpaces-goods-as-china-consumer-market-enters-new-stage-experts",
+          "date": "9月24日",
+          "desc": "",
+          "dom": true
+        },
+        {
+          "title": "China Consumer Stocks Near Decade Lows as AI Shares Surge",
+          "src": "econotimes.com",
+          "url": "http://www.econotimes.com/China-Consumer-Stocks-Near-Decade-Lows-as-AI-Shares-Surge-1753152",
+          "date": "9月27日",
+          "desc": "",
+          "dom": true
+        }
+      ]
     },
     {
       "name": "其它重大政策及事件",
       "items": [
         {
-          "title": "年内基金发行观察：规模破万亿元 数量创近年新高",
+          "title": "C财经 | 申遗成功后，中餐出海该怎么走？",
           "src": "中国日报财经",
-          "url": "//caijing.chinadaily.com.cn/a/202612/04/WS6b121bbce4b0e14252fcf413.html",
-          "date": "12月4日",
-          "desc": "2026-12-0409:46",
+          "url": "//caijing.chinadaily.com.cn/a/202612/07/WS6b1624b8e4b0e14252fcf94c.html",
+          "date": "12月7日",
+          "desc": "一枚非遗名录的印章，不会直接抹平海外市场的壁垒，却给中餐出海提供了一条更从容的主线：商业扩张和文化传承本是一体。未来在海外的餐桌上，中餐的竞争不再只比拼价格与口味，而是比拼一套完整的饮食文明叙事。2026-12-0711:15",
           "dom": true
         },
         {
-          "title": "国家发展改革委向民营企业公开推介46个投资项目",
+          "title": "稳市政策效果显现 多路资金加力入市",
           "src": "中国日报财经",
-          "url": "//caijing.chinadaily.com.cn/a/202612/04/WS6b121bc0e4b0e14252fcf414.html",
-          "date": "12月4日",
-          "desc": "2026-12-0409:46",
+          "url": "//caijing.chinadaily.com.cn/a/202612/07/WS6b161379e4b0e14252fcf8ab.html",
+          "date": "12月7日",
+          "desc": "2026-12-0709:58",
           "dom": true
         },
         {
-          "title": "荷兰首相批评美国拟进一步限制阿斯麦对华出口",
+          "title": "多地最低工资标准再上调，哪类劳动者最受益？",
           "src": "中国日报财经",
-          "url": "//caijing.chinadaily.com.cn/a/202612/04/WS6b121c8ae4b0e14252fcf41e.html",
-          "date": "12月4日",
-          "desc": "2026-12-0409:50",
+          "url": "//caijing.chinadaily.com.cn/a/202612/07/WS6b161380e4b0e14252fcf8ad.html",
+          "date": "12月7日",
+          "desc": "2026-12-0710:00",
           "dom": true
         },
         {
-          "title": "C财经 | 这届电影院，正靠“不放电影”回血",
+          "title": "当买算力和充话费一样简单，普通人该不该“囤Token”？",
           "src": "中国日报财经",
-          "url": "//caijing.chinadaily.com.cn/a/202612/03/WS6b10d72ce4b0e14252fcf0de.html",
-          "date": "12月3日",
-          "desc": "一张电影票，以前只能看一部电影，现在还能体验一段本来不属于电影的时间。2026-12-0310:42",
+          "url": "//caijing.chinadaily.com.cn/a/202612/07/WS6b1613f9e4b0e14252fcf8b3.html",
+          "date": "12月7日",
+          "desc": "2026-12-0710:03",
           "dom": true
         }
       ]
