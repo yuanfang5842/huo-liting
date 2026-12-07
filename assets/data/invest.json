@@ -1,10 +1,11 @@
 {
-  "updated": "2026-12-07 04:48 UTC",
+  "updated": "2026-12-07 17:40 UTC",
   "offline": false,
   "sources": [
     "✅ 天行KEY已配置(145c****)",
     "天行数据·财经/国内",
     "GDELT·昨日美股等国外股市表现",
+    "GDELT·半导体产业政策与进展及风险",
     "GDELT·新能源产业政策与进展",
     "GDELT·消费产业政策与进展",
     "GDELT·其它重大政策及事件"
@@ -20,12 +21,45 @@
           "date": "12月4日",
           "desc": "2026-12-0409:49",
           "dom": true
+        },
+        {
+          "title": "A股三大指数集体下跌 超3800只个股飘绿",
+          "src": "中华国内",
+          "url": "https://news.china.com/socialgd/10000169/20261207/50013873.html",
+          "date": "12月7日",
+          "desc": "",
+          "dom": true
         }
       ]
     },
     {
       "name": "半导体产业政策与进展及风险",
-      "items": []
+      "items": [
+        {
+          "title": "China chip push gains momentum as breakthroughs spread from manufacturing to AI processors",
+          "src": "globaltimes.cn",
+          "url": "https://www.globaltimes.cn/page/202609/1371061.shtml",
+          "date": "9月21日",
+          "desc": "",
+          "dom": true
+        },
+        {
+          "title": "Another Semiconductor Project Breaks Ground in Guangzhou Huangpu District",
+          "src": "autonews.gasgoo.com",
+          "url": "https://autonews.gasgoo.com/articles/market-industry/another-semiconductor-project-breaks-ground-in-guangzhous-huangpu-district-2105232045495508993",
+          "date": "9月30日",
+          "desc": "",
+          "dom": true
+        },
+        {
+          "title": "Elon Musk says ASML and other critical semiconductor equipment suppliers will expedite shipments to Terafab facility targets volume chip production by Q3 - Q4 , 2028 , in  highly aspirational  timeline",
+          "src": "tomshardware.com",
+          "url": "https://www.tomshardware.com/tech-industry/semiconductors/elon-musk-says-asml-and-other-critical-semiconductor-equipment-suppliers-will-expedite-shipments-to-terafab-facility-targets-volume-chip-production-by-q3-q4-2028-in-highly-aspirational-timeline",
+          "date": "10月21日",
+          "desc": "",
+          "dom": false
+        }
+      ]
     },
     {
       "name": "商业航天产业政策与进展",
