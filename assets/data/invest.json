@@ -1,13 +1,12 @@
 {
-  "updated": "2026-12-09 02:57 UTC",
+  "updated": "2026-12-09 19:30 UTC",
   "offline": false,
   "sources": [
     "✅ 天行KEY已配置(145c****)",
     "天行数据·财经/国内",
     "GDELT·昨日美股等国外股市表现",
-    "GDELT·商业航天产业政策与进展",
+    "GDELT·半导体产业政策与进展及风险",
     "GDELT·新能源产业政策与进展",
-    "GDELT·消费产业政策与进展",
     "GDELT·其它重大政策及事件"
   ],
   "modules": [
@@ -34,64 +33,40 @@
     },
     {
       "name": "半导体产业政策与进展及风险",
-      "items": []
-    },
-    {
-      "name": "商业航天产业政策与进展",
       "items": [
         {
-          "title": "China CERES - 2 rocket returns to flight , placing four satellites into orbit",
+          "title": "China chip push gains momentum as breakthroughs spread from manufacturing to AI processors",
           "src": "globaltimes.cn",
-          "url": "https://www.globaltimes.cn/page/202611/1373836.shtml",
-          "date": "11月7日",
+          "url": "https://www.globaltimes.cn/page/202609/1371061.shtml",
+          "date": "9月21日",
           "desc": "",
           "dom": true
         },
         {
-          "title": "Kinetica - 1 successfully launches 9 satellites as China completes 6 orbital launches in 6 days",
-          "src": "globaltimes.cn",
-          "url": "https://www.globaltimes.cn/page/202609/1370940.shtml",
-          "date": "9月20日",
+          "title": "Another Semiconductor Project Breaks Ground in Guangzhou Huangpu District",
+          "src": "autonews.gasgoo.com",
+          "url": "https://autonews.gasgoo.com/articles/market-industry/another-semiconductor-project-breaks-ground-in-guangzhous-huangpu-district-2105232045495508993",
+          "date": "9月30日",
           "desc": "",
           "dom": true
         },
         {
-          "title": "China Long March rockets carry forward historic grit for new space exploration",
-          "src": "globaltimes.cn",
-          "url": "https://www.globaltimes.cn/page/202610/1372503.shtml",
-          "date": "10月18日",
-          "desc": "",
-          "dom": true
-        },
-        {
-          "title": "China launches 28th batch of internet satellites from Hainan",
-          "src": "thenews.com.pk",
-          "url": "https://www.thenews.com.pk/latest/1421238-china-launches-28th-batch-of-internet-satellites-from-hainan",
-          "date": "10月25日",
-          "desc": "",
-          "dom": true
-        },
-        {
-          "title": "Prediction : 2 Space Stocks That Could Join SpaceX and Rocket Lab in the Nasdaq - 100 by 2030",
-          "src": "fool.com",
-          "url": "https://www.fool.com/investing/2026/10/02/prediction-2-space-stocks-that-could-join-spacex-i/",
-          "date": "10月2日",
+          "title": "Elon Musk says ASML and other critical semiconductor equipment suppliers will expedite shipments to Terafab facility targets volume chip production by Q3 - Q4 , 2028 , in  highly aspirational  timeline",
+          "src": "tomshardware.com",
+          "url": "https://www.tomshardware.com/tech-industry/semiconductors/elon-musk-says-asml-and-other-critical-semiconductor-equipment-suppliers-will-expedite-shipments-to-terafab-facility-targets-volume-chip-production-by-q3-q4-2028-in-highly-aspirational-timeline",
+          "date": "10月21日",
           "desc": "",
           "dom": false
         }
       ]
     },
     {
+      "name": "商业航天产业政策与进展",
+      "items": []
+    },
+    {
       "name": "新能源产业政策与进展",
       "items": [
-        {
-          "title": "我国海上风电累计装机容量占全球比重过半",
-          "src": "中国日报财经",
-          "url": "//caijing.chinadaily.com.cn/a/202612/07/WS6b16137ce4b0e14252fcf8ac.html",
-          "date": "12月7日",
-          "desc": "2026-12-0709:59",
-          "dom": true
-        },
         {
           "title": "Ganfeng Lithium Net profit for first three quarters surged 195 times year - on - year",
           "src": "autonews.gasgoo.com",
@@ -124,32 +99,7 @@
     },
     {
       "name": "消费产业政策与进展",
-      "items": [
-        {
-          "title": "From barbecue to immersive theater , diverse consumption scenarios bring new vitality to China consumer market",
-          "src": "china.org.cn",
-          "url": "http://www.china.org.cn/2026-09/25/content_118712917.shtml",
-          "date": "9月25日",
-          "desc": "",
-          "dom": true
-        },
-        {
-          "title": "( China Economic Roundtable ) Service consumption outpaces goods as China consumer market enters new stage : experts",
-          "src": "bignewsnetwork.com",
-          "url": "http://www.bignewsnetwork.com/news/279328015/china-economic-roundtable-service-consumption-outpaces-goods-as-china-consumer-market-enters-new-stage-experts",
-          "date": "9月24日",
-          "desc": "",
-          "dom": true
-        },
-        {
-          "title": "China Consumer Stocks Near Decade Lows as AI Shares Surge",
-          "src": "econotimes.com",
-          "url": "http://www.econotimes.com/China-Consumer-Stocks-Near-Decade-Lows-as-AI-Shares-Surge-1753152",
-          "date": "9月27日",
-          "desc": "",
-          "dom": true
-        }
-      ]
+      "items": []
     },
     {
       "name": "其它重大政策及事件",
@@ -163,27 +113,27 @@
           "dom": true
         },
         {
-          "title": "《人民币存贷款利率管理规定》明年施行 有啥变化",
+          "title": "11月份我国CPI同比上涨0.6%",
           "src": "中国日报财经",
-          "url": "//caijing.chinadaily.com.cn/a/202612/08/WS6b176097e4b0e14252fcfeb9.html",
-          "date": "12月8日",
-          "desc": "2026-12-0809:41",
+          "url": "//caijing.chinadaily.com.cn/a/202612/09/WS6b18ced0e4b0e14252fd03da.html",
+          "date": "12月9日",
+          "desc": "2026-12-0911:44",
           "dom": true
         },
         {
-          "title": "不烧煤的“虚拟电厂”如何保障用电？",
+          "title": "11月全球投资者净买入67亿美元中国股票",
           "src": "中国日报财经",
-          "url": "//caijing.chinadaily.com.cn/a/202612/08/WS6b176193e4b0e14252fcfebf.html",
-          "date": "12月8日",
-          "desc": "2026-12-0809:46",
+          "url": "//caijing.chinadaily.com.cn/a/202612/09/WS6b18cf3fe4b0e14252fd03dc.html",
+          "date": "12月9日",
+          "desc": "2026-12-0911:46",
           "dom": true
         },
         {
-          "title": "C财经 | 申遗成功后，中餐出海该怎么走？",
+          "title": "十年筑基，“中国网谷”何以成谷？",
           "src": "中国日报财经",
-          "url": "//caijing.chinadaily.com.cn/a/202612/07/WS6b1624b8e4b0e14252fcf94c.html",
-          "date": "12月7日",
-          "desc": "一枚非遗名录的印章，不会直接抹平海外市场的壁垒，却给中餐出海提供了一条更从容的主线：商业扩张和文化传承本是一体。未来在海外的餐桌上，中餐的竞争不再只比拼价格与口味，而是比拼一套完整的饮食文明叙事。2026-12-0711:15",
+          "url": "//caijing.chinadaily.com.cn/a/202612/09/WS6b18cfd0e4b0e14252fd03de.html",
+          "date": "12月9日",
+          "desc": "2026-12-0911:49",
           "dom": true
         }
       ]
