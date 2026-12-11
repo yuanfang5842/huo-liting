@@ -1,12 +1,11 @@
 {
-  "updated": "2026-12-11 04:51 UTC",
+  "updated": "2026-12-11 22:31 UTC",
   "offline": false,
   "sources": [
     "✅ 天行KEY已配置(145c****)",
     "天行数据·财经/国内",
     "GDELT·昨日美股等国外股市表现",
     "GDELT·半导体产业政策与进展及风险",
-    "GDELT·新能源产业政策与进展",
     "GDELT·消费产业政策与进展",
     "GDELT·其它重大政策及事件"
   ],
@@ -20,6 +19,14 @@
           "url": "//caijing.chinadaily.com.cn/a/202612/10/WS6b1a0522e4b0e14252fd0774.html",
           "date": "12月10日",
           "desc": "2026-12-1009:48",
+          "dom": true
+        },
+        {
+          "title": "韩国又跌熔断了 股市遭遇重挫",
+          "src": "中华国内",
+          "url": "https://news.china.com/socialgd/10000169/20261211/50030935.html",
+          "date": "12月11日",
+          "desc": "",
           "dom": true
         }
       ]
@@ -59,32 +66,7 @@
     },
     {
       "name": "新能源产业政策与进展",
-      "items": [
-        {
-          "title": "Ganfeng Lithium Net profit for first three quarters surged 195 times year - on - year",
-          "src": "autonews.gasgoo.com",
-          "url": "https://autonews.gasgoo.com/articles/ev/ganfeng-lithium-net-profit-for-first-three-quarters-surged-195-times-year-on-year-2111353166137802752",
-          "date": "10月17日",
-          "desc": "",
-          "dom": true
-        },
-        {
-          "title": "Energy storage driving global green transition",
-          "src": "europe.chinadaily.com.cn",
-          "url": "http://europe.chinadaily.com.cn/a/202610/17/WS6ad2ae71e4b06d4aa0563473.html",
-          "date": "10月17日",
-          "desc": "",
-          "dom": true
-        },
-        {
-          "title": "Global Battery Electrolyte Market to Reach USD 50 . 98 Bn . by 2034 as EV Expansion , Grid - Scale Energy Storage and Next - Generation Battery Technologies Accelerate Demand Maximize Market Research Reports",
-          "src": "prnewswire.com",
-          "url": "https://www.prnewswire.com/news-releases/global-battery-electrolyte-market-to-reach-usd-50-98-bn-by-2034-as-ev-expansion-grid-scale-energy-storage-and-next-generation-battery-technologies-accelerate-demand-maximize-market-research-reports-302894415.html",
-          "date": "9月30日",
-          "desc": "",
-          "dom": false
-        }
-      ]
+      "items": []
     },
     {
       "name": "医药行业产业政策与进展",
@@ -123,35 +105,35 @@
       "name": "其它重大政策及事件",
       "items": [
         {
-          "title": "11月末我国外储规模33841亿美元 央行黄金储备“25连增”",
+          "title": "网传以旧换新补贴“额度告急”是真的吗？明年还有补贴吗？",
           "src": "中国日报财经",
-          "url": "//caijing.chinadaily.com.cn/a/202612/08/WS6b17609ee4b0e14252fcfeba.html",
-          "date": "12月8日",
-          "desc": "2026-12-0809:42",
+          "url": "//caijing.chinadaily.com.cn/a/202612/11/WS6b1badd3e4b0e14252fd0e5f.html",
+          "date": "12月11日",
+          "desc": "2026-12-1116:01",
           "dom": true
         },
         {
-          "title": "“东吴证券+东海证券”获中国证监会批复同意",
+          "title": "25年探索答案：入世给中国带来什么？",
           "src": "中国日报财经",
-          "url": "//caijing.chinadaily.com.cn/a/202612/10/WS6b1a052ce4b0e14252fd0775.html",
-          "date": "12月10日",
-          "desc": "2026-12-1009:49",
+          "url": "//caijing.chinadaily.com.cn/a/202612/11/WS6b1bacc7e4b0e14252fd0e56.html",
+          "date": "12月11日",
+          "desc": "2026-12-1115:56",
           "dom": true
         },
         {
-          "title": "上交所：会同有关方面抓紧研究出台更多增量政策",
+          "title": "国家统计局：全国粮食总产量72235万吨",
           "src": "中国日报财经",
-          "url": "//caijing.chinadaily.com.cn/a/202612/10/WS6b1a0584e4b0e14252fd0776.html",
-          "date": "12月10日",
-          "desc": "2026-12-1009:50",
+          "url": "//caijing.chinadaily.com.cn/a/202612/11/WS6b1bad0ce4b0e14252fd0e58.html",
+          "date": "12月11日",
+          "desc": "2026-12-1115:57",
           "dom": true
         },
         {
-          "title": "出口飙涨超1300%！国产爆款，全球下单",
+          "title": "A股多个指数样本调整 新经济权重抬升",
           "src": "中国日报财经",
-          "url": "//caijing.chinadaily.com.cn/a/202612/10/WS6b1a0628e4b0e14252fd0790.html",
-          "date": "12月10日",
-          "desc": "2026-12-1009:53",
+          "url": "//caijing.chinadaily.com.cn/a/202612/11/WS6b1bad47e4b0e14252fd0e5d.html",
+          "date": "12月11日",
+          "desc": "2026-12-1115:58",
           "dom": true
         }
       ]
