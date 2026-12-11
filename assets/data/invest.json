@@ -1,10 +1,11 @@
 {
-  "updated": "2026-12-10 11:42 UTC",
+  "updated": "2026-12-11 04:51 UTC",
   "offline": false,
   "sources": [
     "✅ 天行KEY已配置(145c****)",
     "天行数据·财经/国内",
     "GDELT·昨日美股等国外股市表现",
+    "GDELT·半导体产业政策与进展及风险",
     "GDELT·新能源产业政策与进展",
     "GDELT·消费产业政策与进展",
     "GDELT·其它重大政策及事件"
@@ -20,20 +21,37 @@
           "date": "12月10日",
           "desc": "2026-12-1009:48",
           "dom": true
-        },
-        {
-          "title": "明年或将继续加息 美联储点阵图转鹰",
-          "src": "中华国内",
-          "url": "https://news.china.com/socialgd/10000169/20261210/50025766.html",
-          "date": "12月10日",
-          "desc": "",
-          "dom": true
         }
       ]
     },
     {
       "name": "半导体产业政策与进展及风险",
-      "items": []
+      "items": [
+        {
+          "title": "China chip push gains momentum as breakthroughs spread from manufacturing to AI processors",
+          "src": "globaltimes.cn",
+          "url": "https://www.globaltimes.cn/page/202609/1371061.shtml",
+          "date": "9月21日",
+          "desc": "",
+          "dom": true
+        },
+        {
+          "title": "Another Semiconductor Project Breaks Ground in Guangzhou Huangpu District",
+          "src": "autonews.gasgoo.com",
+          "url": "https://autonews.gasgoo.com/articles/market-industry/another-semiconductor-project-breaks-ground-in-guangzhous-huangpu-district-2105232045495508993",
+          "date": "9月30日",
+          "desc": "",
+          "dom": true
+        },
+        {
+          "title": "Elon Musk says ASML and other critical semiconductor equipment suppliers will expedite shipments to Terafab facility targets volume chip production by Q3 - Q4 , 2028 , in  highly aspirational  timeline",
+          "src": "tomshardware.com",
+          "url": "https://www.tomshardware.com/tech-industry/semiconductors/elon-musk-says-asml-and-other-critical-semiconductor-equipment-suppliers-will-expedite-shipments-to-terafab-facility-targets-volume-chip-production-by-q3-q4-2028-in-highly-aspirational-timeline",
+          "date": "10月21日",
+          "desc": "",
+          "dom": false
+        }
+      ]
     },
     {
       "name": "商业航天产业政策与进展",
@@ -43,12 +61,28 @@
       "name": "新能源产业政策与进展",
       "items": [
         {
-          "title": "新能源与传统能源协同发力 解锁中国能源保供密码",
-          "src": "中华国内",
-          "url": "https://news.china.com/domestic/945/20261210/50024450.html",
-          "date": "12月10日",
+          "title": "Ganfeng Lithium Net profit for first three quarters surged 195 times year - on - year",
+          "src": "autonews.gasgoo.com",
+          "url": "https://autonews.gasgoo.com/articles/ev/ganfeng-lithium-net-profit-for-first-three-quarters-surged-195-times-year-on-year-2111353166137802752",
+          "date": "10月17日",
           "desc": "",
           "dom": true
+        },
+        {
+          "title": "Energy storage driving global green transition",
+          "src": "europe.chinadaily.com.cn",
+          "url": "http://europe.chinadaily.com.cn/a/202610/17/WS6ad2ae71e4b06d4aa0563473.html",
+          "date": "10月17日",
+          "desc": "",
+          "dom": true
+        },
+        {
+          "title": "Global Battery Electrolyte Market to Reach USD 50 . 98 Bn . by 2034 as EV Expansion , Grid - Scale Energy Storage and Next - Generation Battery Technologies Accelerate Demand Maximize Market Research Reports",
+          "src": "prnewswire.com",
+          "url": "https://www.prnewswire.com/news-releases/global-battery-electrolyte-market-to-reach-usd-50-98-bn-by-2034-as-ev-expansion-grid-scale-energy-storage-and-next-generation-battery-technologies-accelerate-demand-maximize-market-research-reports-302894415.html",
+          "date": "9月30日",
+          "desc": "",
+          "dom": false
         }
       ]
     },
@@ -60,10 +94,26 @@
       "name": "消费产业政策与进展",
       "items": [
         {
-          "title": "大众汽车员工主动离职奖36万元 冲刺奖金激励计划启动",
-          "src": "中华国内",
-          "url": "https://news.china.com/socialgd/10000169/20261210/50025771.html",
-          "date": "12月10日",
+          "title": "From barbecue to immersive theater , diverse consumption scenarios bring new vitality to China consumer market",
+          "src": "china.org.cn",
+          "url": "http://www.china.org.cn/2026-09/25/content_118712917.shtml",
+          "date": "9月25日",
+          "desc": "",
+          "dom": true
+        },
+        {
+          "title": "( China Economic Roundtable ) Service consumption outpaces goods as China consumer market enters new stage : experts",
+          "src": "bignewsnetwork.com",
+          "url": "http://www.bignewsnetwork.com/news/279328015/china-economic-roundtable-service-consumption-outpaces-goods-as-china-consumer-market-enters-new-stage-experts",
+          "date": "9月24日",
+          "desc": "",
+          "dom": true
+        },
+        {
+          "title": "China Consumer Stocks Near Decade Lows as AI Shares Surge",
+          "src": "econotimes.com",
+          "url": "http://www.econotimes.com/China-Consumer-Stocks-Near-Decade-Lows-as-AI-Shares-Surge-1753152",
+          "date": "9月27日",
           "desc": "",
           "dom": true
         }
@@ -72,14 +122,6 @@
     {
       "name": "其它重大政策及事件",
       "items": [
-        {
-          "title": "特朗普施压降息未果 白宫与央行紧张再现",
-          "src": "中华国内",
-          "url": "https://news.china.com/socialgd/10000169/20261210/50025759.html",
-          "date": "12月10日",
-          "desc": "",
-          "dom": true
-        },
         {
           "title": "11月末我国外储规模33841亿美元 央行黄金储备“25连增”",
           "src": "中国日报财经",
@@ -102,6 +144,14 @@
           "url": "//caijing.chinadaily.com.cn/a/202612/10/WS6b1a0584e4b0e14252fd0776.html",
           "date": "12月10日",
           "desc": "2026-12-1009:50",
+          "dom": true
+        },
+        {
+          "title": "出口飙涨超1300%！国产爆款，全球下单",
+          "src": "中国日报财经",
+          "url": "//caijing.chinadaily.com.cn/a/202612/10/WS6b1a0628e4b0e14252fd0790.html",
+          "date": "12月10日",
+          "desc": "2026-12-1009:53",
           "dom": true
         }
       ]
