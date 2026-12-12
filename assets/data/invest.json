@@ -1,11 +1,12 @@
 {
-  "updated": "2026-12-11 22:31 UTC",
+  "updated": "2026-12-12 12:36 UTC",
   "offline": false,
   "sources": [
     "✅ 天行KEY已配置(145c****)",
     "天行数据·财经/国内",
     "GDELT·昨日美股等国外股市表现",
-    "GDELT·半导体产业政策与进展及风险",
+    "GDELT·新能源产业政策与进展",
+    "GDELT·医药行业产业政策与进展",
     "GDELT·消费产业政策与进展",
     "GDELT·其它重大政策及事件"
   ],
@@ -20,45 +21,12 @@
           "date": "12月10日",
           "desc": "2026-12-1009:48",
           "dom": true
-        },
-        {
-          "title": "韩国又跌熔断了 股市遭遇重挫",
-          "src": "中华国内",
-          "url": "https://news.china.com/socialgd/10000169/20261211/50030935.html",
-          "date": "12月11日",
-          "desc": "",
-          "dom": true
         }
       ]
     },
     {
       "name": "半导体产业政策与进展及风险",
-      "items": [
-        {
-          "title": "China chip push gains momentum as breakthroughs spread from manufacturing to AI processors",
-          "src": "globaltimes.cn",
-          "url": "https://www.globaltimes.cn/page/202609/1371061.shtml",
-          "date": "9月21日",
-          "desc": "",
-          "dom": true
-        },
-        {
-          "title": "Another Semiconductor Project Breaks Ground in Guangzhou Huangpu District",
-          "src": "autonews.gasgoo.com",
-          "url": "https://autonews.gasgoo.com/articles/market-industry/another-semiconductor-project-breaks-ground-in-guangzhous-huangpu-district-2105232045495508993",
-          "date": "9月30日",
-          "desc": "",
-          "dom": true
-        },
-        {
-          "title": "Elon Musk says ASML and other critical semiconductor equipment suppliers will expedite shipments to Terafab facility targets volume chip production by Q3 - Q4 , 2028 , in  highly aspirational  timeline",
-          "src": "tomshardware.com",
-          "url": "https://www.tomshardware.com/tech-industry/semiconductors/elon-musk-says-asml-and-other-critical-semiconductor-equipment-suppliers-will-expedite-shipments-to-terafab-facility-targets-volume-chip-production-by-q3-q4-2028-in-highly-aspirational-timeline",
-          "date": "10月21日",
-          "desc": "",
-          "dom": false
-        }
-      ]
+      "items": []
     },
     {
       "name": "商业航天产业政策与进展",
@@ -66,15 +34,41 @@
     },
     {
       "name": "新能源产业政策与进展",
-      "items": []
+      "items": [
+        {
+          "title": "全球占比过半！我国海上风电装机超5000万千瓦",
+          "src": "中华国内",
+          "url": "https://news.china.com/domestic/945/20261212/50034858.html",
+          "date": "12月12日",
+          "desc": "",
+          "dom": true
+        }
+      ]
     },
     {
       "name": "医药行业产业政策与进展",
-      "items": []
+      "items": [
+        {
+          "title": "India biotech start - ups need patient capital to drive novel drug innovation , industry leaders say",
+          "src": "thehindubusinessline.com",
+          "url": "https://www.thehindubusinessline.com/companies/indias-biotech-start-ups-need-patient-capital-to-drive-novel-drug-innovation-industry-leaders-say/article71487718.ece",
+          "date": "9月20日",
+          "desc": "",
+          "dom": false
+        }
+      ]
     },
     {
       "name": "消费产业政策与进展",
       "items": [
+        {
+          "title": "一涨再涨 “牛肉自由”没了吗 消费者钱包承压",
+          "src": "中华国内",
+          "url": "https://news.china.com/socialgd/10000169/20261212/50035003.html",
+          "date": "12月12日",
+          "desc": "",
+          "dom": true
+        },
         {
           "title": "From barbecue to immersive theater , diverse consumption scenarios bring new vitality to China consumer market",
           "src": "china.org.cn",
