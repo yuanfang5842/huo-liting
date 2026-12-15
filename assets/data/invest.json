@@ -1,11 +1,10 @@
 {
-  "updated": "2026-12-14 23:39 UTC",
+  "updated": "2026-12-15 17:12 UTC",
   "offline": false,
   "sources": [
     "✅ 天行KEY已配置(145c****)",
     "天行数据·财经/国内",
     "GDELT·昨日美股等国外股市表现",
-    "GDELT·医药行业产业政策与进展",
     "GDELT·消费产业政策与进展",
     "GDELT·其它重大政策及事件"
   ],
@@ -37,26 +36,17 @@
     },
     {
       "name": "医药行业产业政策与进展",
-      "items": [
-        {
-          "title": "Ono Pharma Announces Settlement of U . S . Patent Infringement Litigation with Amgen Concerning OPDIVO® ( nivolumab ... - Pharma / BioTech / Nutrition - ONO Pharmaceutical Co ., Ltd",
-          "src": "newswiretoday.com",
-          "url": "https://www.newswiretoday.com/news/187299/",
-          "date": "11月26日",
-          "desc": "",
-          "dom": false
-        }
-      ]
+      "items": []
     },
     {
       "name": "消费产业政策与进展",
       "items": [
         {
-          "title": "消费税部分应税消费品征收环节将后移 调整至零售或批发环节",
-          "src": "中华国内",
-          "url": "https://news.china.com/socialgd/10000169/20261214/50042186.html",
-          "date": "12月14日",
-          "desc": "",
+          "title": "消费税改革迎重要进展 部分品目征收环节后移",
+          "src": "中国日报财经",
+          "url": "//caijing.chinadaily.com.cn/a/202612/15/WS6b20b462e4b0e14252fd17a3.html",
+          "date": "12月15日",
+          "desc": "2026-12-1511:30",
           "dom": true
         },
         {
@@ -89,35 +79,35 @@
       "name": "其它重大政策及事件",
       "items": [
         {
+          "title": "货币政策延续适度宽松 明年降准降息有空间",
+          "src": "中国日报财经",
+          "url": "//caijing.chinadaily.com.cn/a/202612/15/WS6b20b4afe4b0e14252fd17a5.html",
+          "date": "12月15日",
+          "desc": "2026-12-1511:31",
+          "dom": true
+        },
+        {
+          "title": "11月金融数据出炉，释放哪些信号",
+          "src": "中国日报财经",
+          "url": "//caijing.chinadaily.com.cn/a/202612/15/WS6b20af14e4b0e14252fd177e.html",
+          "date": "12月15日",
+          "desc": "2026-12-1508:43",
+          "dom": true
+        },
+        {
+          "title": "11月份我国工业机器人产量同比增长17.2%",
+          "src": "中国日报财经",
+          "url": "//caijing.chinadaily.com.cn/a/202612/15/WS6b20b0d4e4b0e14252fd1783.html",
+          "date": "12月15日",
+          "desc": "2026-12-1511:12",
+          "dom": true
+        },
+        {
           "title": "C财经｜AI时代，普通人的饭碗怎么办？",
           "src": "中国日报财经",
           "url": "//caijing.chinadaily.com.cn/a/202612/14/WS6b1faed2e4b0e14252fd15d5.html",
           "date": "12月14日",
           "desc": "中央经济工作会议把“人工智能”和“就业”放在同一张桌子上研究，全国发展和改革工作会议把“实训基地”“以工代赈”这样的实招摆出来，传递的信号很清楚：发展为了人民，技术进步不能以普通人的饭碗为代价。2026-12-1416:54",
-          "dom": true
-        },
-        {
-          "title": "扩内需促改革 多部门明确明年工作重点",
-          "src": "中国日报财经",
-          "url": "//caijing.chinadaily.com.cn/a/202612/14/WS6b1f5e44e4b0e14252fd1224.html",
-          "date": "12月14日",
-          "desc": "2026-12-1410:59",
-          "dom": true
-        },
-        {
-          "title": "基础教育新政，释放哪些信号？",
-          "src": "中国日报财经",
-          "url": "//caijing.chinadaily.com.cn/a/202612/14/WS6b1f5e48e4b0e14252fd1227.html",
-          "date": "12月14日",
-          "desc": "2026-12-1411:01",
-          "dom": true
-        },
-        {
-          "title": "估值调整之后，北交所价值重估看什么",
-          "src": "中国日报财经",
-          "url": "//caijing.chinadaily.com.cn/a/202612/14/WS6b1f5fc1e4b0e14252fd1238.html",
-          "date": "12月14日",
-          "desc": "2026-12-1411:16",
           "dom": true
         }
       ]
