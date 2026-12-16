@@ -1,10 +1,12 @@
 {
-  "updated": "2026-12-15 17:12 UTC",
+  "updated": "2026-12-16 08:11 UTC",
   "offline": false,
   "sources": [
     "✅ 天行KEY已配置(145c****)",
     "天行数据·财经/国内",
     "GDELT·昨日美股等国外股市表现",
+    "GDELT·新能源产业政策与进展",
+    "GDELT·医药行业产业政策与进展",
     "GDELT·消费产业政策与进展",
     "GDELT·其它重大政策及事件"
   ],
@@ -32,11 +34,45 @@
     },
     {
       "name": "新能源产业政策与进展",
-      "items": []
+      "items": [
+        {
+          "title": "Ganfeng Lithium Net profit for first three quarters surged 195 times year - on - year",
+          "src": "autonews.gasgoo.com",
+          "url": "https://autonews.gasgoo.com/articles/ev/ganfeng-lithium-net-profit-for-first-three-quarters-surged-195-times-year-on-year-2111353166137802752",
+          "date": "10月17日",
+          "desc": "",
+          "dom": true
+        },
+        {
+          "title": "Energy storage driving global green transition",
+          "src": "europe.chinadaily.com.cn",
+          "url": "http://europe.chinadaily.com.cn/a/202610/17/WS6ad2ae71e4b06d4aa0563473.html",
+          "date": "10月17日",
+          "desc": "",
+          "dom": true
+        },
+        {
+          "title": "Global Battery Electrolyte Market to Reach USD 50 . 98 Bn . by 2034 as EV Expansion , Grid - Scale Energy Storage and Next - Generation Battery Technologies Accelerate Demand Maximize Market Research Reports",
+          "src": "prnewswire.com",
+          "url": "https://www.prnewswire.com/news-releases/global-battery-electrolyte-market-to-reach-usd-50-98-bn-by-2034-as-ev-expansion-grid-scale-energy-storage-and-next-generation-battery-technologies-accelerate-demand-maximize-market-research-reports-302894415.html",
+          "date": "9月30日",
+          "desc": "",
+          "dom": false
+        }
+      ]
     },
     {
       "name": "医药行业产业政策与进展",
-      "items": []
+      "items": [
+        {
+          "title": "Ono Pharma Announces Settlement of U . S . Patent Infringement Litigation with Amgen Concerning OPDIVO® ( nivolumab ... - Pharma / BioTech / Nutrition - ONO Pharmaceutical Co ., Ltd",
+          "src": "newswiretoday.com",
+          "url": "https://www.newswiretoday.com/news/187299/",
+          "date": "11月26日",
+          "desc": "",
+          "dom": false
+        }
+      ]
     },
     {
       "name": "消费产业政策与进展",
@@ -47,30 +83,6 @@
           "url": "//caijing.chinadaily.com.cn/a/202612/15/WS6b20b462e4b0e14252fd17a3.html",
           "date": "12月15日",
           "desc": "2026-12-1511:30",
-          "dom": true
-        },
-        {
-          "title": "From barbecue to immersive theater , diverse consumption scenarios bring new vitality to China consumer market",
-          "src": "china.org.cn",
-          "url": "http://www.china.org.cn/2026-09/25/content_118712917.shtml",
-          "date": "9月25日",
-          "desc": "",
-          "dom": true
-        },
-        {
-          "title": "( China Economic Roundtable ) Service consumption outpaces goods as China consumer market enters new stage : experts",
-          "src": "bignewsnetwork.com",
-          "url": "http://www.bignewsnetwork.com/news/279328015/china-economic-roundtable-service-consumption-outpaces-goods-as-china-consumer-market-enters-new-stage-experts",
-          "date": "9月24日",
-          "desc": "",
-          "dom": true
-        },
-        {
-          "title": "China Consumer Stocks Near Decade Lows as AI Shares Surge",
-          "src": "econotimes.com",
-          "url": "http://www.econotimes.com/China-Consumer-Stocks-Near-Decade-Lows-as-AI-Shares-Surge-1753152",
-          "date": "9月27日",
-          "desc": "",
           "dom": true
         }
       ]
