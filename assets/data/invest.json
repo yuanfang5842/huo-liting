@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-17 11:58 UTC",
+  "updated": "2026-12-17 17:35 UTC",
   "offline": false,
   "sources": [
     "✅ 天行KEY已配置(145c****)",
@@ -21,14 +21,6 @@
       "name": "商业航天产业政策与进展",
       "items": [
         {
-          "title": "我国成功发射中国移动03星、泰景六号卫星",
-          "src": "中华国内",
-          "url": "https://news.china.com/domestic/945/20261217/50052692.html",
-          "date": "12月17日",
-          "desc": "",
-          "dom": true
-        },
-        {
           "title": "China CERES - 2 rocket returns to flight , placing four satellites into orbit",
           "src": "globaltimes.cn",
           "url": "https://www.globaltimes.cn/page/202611/1373836.shtml",
@@ -49,6 +41,14 @@
           "src": "thenews.com.pk",
           "url": "https://www.thenews.com.pk/latest/1421238-china-launches-28th-batch-of-internet-satellites-from-hainan",
           "date": "10月25日",
+          "desc": "",
+          "dom": true
+        },
+        {
+          "title": "China launches a new series of remote sensing satellites | The Peninsula Qatar",
+          "src": "thepeninsulaqatar.com",
+          "url": "http://thepeninsulaqatar.com/article/24/09/2026/china-launches-a-new-series-of-remote-sensing-satellites",
+          "date": "9月24日",
           "desc": "",
           "dom": true
         },
