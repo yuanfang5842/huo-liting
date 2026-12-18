@@ -1,11 +1,10 @@
 {
-  "updated": "2026-12-18 02:53 UTC",
+  "updated": "2026-12-18 11:40 UTC",
   "offline": false,
   "sources": [
     "✅ 天行KEY已配置(145c****)",
     "天行数据·财经/国内",
-    "GDELT·新能源产业政策与进展",
-    "GDELT·消费产业政策与进展",
+    "GDELT·医药行业产业政策与进展",
     "GDELT·其它重大政策及事件"
   ],
   "modules": [
@@ -23,59 +22,50 @@
     },
     {
       "name": "新能源产业政策与进展",
-      "items": [
-        {
-          "title": "Ganfeng Lithium Net profit for first three quarters surged 195 times year - on - year",
-          "src": "autonews.gasgoo.com",
-          "url": "https://autonews.gasgoo.com/articles/ev/ganfeng-lithium-net-profit-for-first-three-quarters-surged-195-times-year-on-year-2111353166137802752",
-          "date": "10月17日",
-          "desc": "",
-          "dom": true
-        },
-        {
-          "title": "Energy storage driving global green transition",
-          "src": "europe.chinadaily.com.cn",
-          "url": "http://europe.chinadaily.com.cn/a/202610/17/WS6ad2ae71e4b06d4aa0563473.html",
-          "date": "10月17日",
-          "desc": "",
-          "dom": true
-        },
-        {
-          "title": "Global Battery Electrolyte Market to Reach USD 50 . 98 Bn . by 2034 as EV Expansion , Grid - Scale Energy Storage and Next - Generation Battery Technologies Accelerate Demand Maximize Market Research Reports",
-          "src": "prnewswire.com",
-          "url": "https://www.prnewswire.com/news-releases/global-battery-electrolyte-market-to-reach-usd-50-98-bn-by-2034-as-ev-expansion-grid-scale-energy-storage-and-next-generation-battery-technologies-accelerate-demand-maximize-market-research-reports-302894415.html",
-          "date": "9月30日",
-          "desc": "",
-          "dom": false
-        }
-      ]
-    },
-    {
-      "name": "医药行业产业政策与进展",
       "items": []
     },
     {
-      "name": "消费产业政策与进展",
+      "name": "医药行业产业政策与进展",
       "items": [
         {
-          "title": "消费税改革迎重要进展 部分品目征收环节后移",
+          "title": "职工医保个账资金，能买啥",
           "src": "中国日报财经",
-          "url": "//caijing.chinadaily.com.cn/a/202612/15/WS6b20b462e4b0e14252fd17a3.html",
-          "date": "12月15日",
-          "desc": "2026-12-1511:30",
+          "url": "//caijing.chinadaily.com.cn/a/202612/18/WS6b24f506e4b0e14252fd2584.html",
+          "date": "12月18日",
+          "desc": "不少人注意到，最近走进有的定点零售药店，一张“职工医保个人账户支付白名单”贴在醒目位置，哪些能用个账刷、哪些不能刷，清清楚楚。记者从12月12日召开的全国医疗保障工作会议获悉：目前，已有22个省份明确个人账户在定点零售药店的支付边界。2026-12-1815:22",
           "dom": true
         }
       ]
+    },
+    {
+      "name": "消费产业政策与进展",
+      "items": []
     },
     {
       "name": "其它重大政策及事件",
       "items": [
         {
-          "title": "货币政策延续适度宽松 明年降准降息有空间",
+          "title": "九部门发布人形机器人产业标准体系建设指南",
           "src": "中国日报财经",
-          "url": "//caijing.chinadaily.com.cn/a/202612/15/WS6b20b4afe4b0e14252fd17a5.html",
-          "date": "12月15日",
-          "desc": "2026-12-1511:31",
+          "url": "//caijing.chinadaily.com.cn/a/202612/18/WS6b24f676e4b0e14252fd25a3.html",
+          "date": "12月18日",
+          "desc": "工业和信息化部等九部门18日对外发布《国家人形机器人产业标准体系建设指南（2026版）》，提出到2028年，建成系统科学、协调配套的人形机器人产业标准体系，完成至少100项关键标准制定，开展标准宣贯和实施推广的企事业单位超过200家，为人形机器人产业高质量发展提供坚实支撑。指南明确将着力建立健全人形机器人产业标准体系，重点突破基础共性、类脑与智算、肢体与部组件、整机与系统、应用、安全伦理等领域标准研制。2026-12-1817:01",
+          "dom": true
+        },
+        {
+          "title": "中国金融债券面向全球投资者直投发行首单落地",
+          "src": "中国日报财经",
+          "url": "//caijing.chinadaily.com.cn/a/202612/18/WS6b24dda7e4b0e14252fd2457.html",
+          "date": "12月18日",
+          "desc": "记者12月17日从中国外汇交易中心获悉，中国金融债券面向全球投资者直投发行的首单业务成功落地。中国外汇交易中心表示，此次发行为境外机构首次直接参与境内政策性金融债发行定价，定价机制透明、高效、规范，有利于促进债券合理定价。2026-12-1815:14",
+          "dom": true
+        },
+        {
+          "title": "首批支持民企参与的标志性重大应用场景项目发布",
+          "src": "中国日报财经",
+          "url": "//caijing.chinadaily.com.cn/a/202612/18/WS6b24d41de4b0e14252fd23ec.html",
+          "date": "12月18日",
+          "desc": "记者17日获悉，国家发展改革委近日召开支持民营企业参与场景建设对接会，进一步贯彻落实中央经济工作会议精神，支持民营企业参与场景建设、促进民营经济高质量发展。2026-12-1814:34",
           "dom": true
         },
         {
@@ -84,22 +74,6 @@
           "url": "//caijing.chinadaily.com.cn/a/202612/17/WS6b2339b3e4b0e14252fd1f00.html",
           "date": "12月17日",
           "desc": "2026-12-1709:22",
-          "dom": true
-        },
-        {
-          "title": "为生育养育减负 多地打出政策支持“组合拳”",
-          "src": "中国日报财经",
-          "url": "//caijing.chinadaily.com.cn/a/202612/17/WS6b2339b7e4b0e14252fd1f01.html",
-          "date": "12月17日",
-          "desc": "2026-12-1709:23",
-          "dom": true
-        },
-        {
-          "title": "充电宝上飞机新规将留合理过渡期",
-          "src": "中国日报财经",
-          "url": "//caijing.chinadaily.com.cn/a/202612/17/WS6b233b1de4b0e14252fd1f05.html",
-          "date": "12月17日",
-          "desc": "2026-12-1709:29",
           "dom": true
         }
       ]
