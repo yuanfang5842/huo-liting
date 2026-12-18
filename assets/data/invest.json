@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-17 21:33 UTC",
+  "updated": "2026-12-18 02:53 UTC",
   "offline": false,
   "sources": [
     "✅ 天行KEY已配置(145c****)",
@@ -63,14 +63,6 @@
           "url": "//caijing.chinadaily.com.cn/a/202612/15/WS6b20b462e4b0e14252fd17a3.html",
           "date": "12月15日",
           "desc": "2026-12-1511:30",
-          "dom": true
-        },
-        {
-          "title": "专家解读消费税新变化影响 终端售价受关注",
-          "src": "中华国内",
-          "url": "https://news.china.com/socialgd/10000169/20261217/50053116.html",
-          "date": "12月17日",
-          "desc": "",
           "dom": true
         }
       ]
