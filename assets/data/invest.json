@@ -1,10 +1,11 @@
 {
-  "updated": "2026-12-19 02:49 UTC",
+  "updated": "2026-12-19 11:06 UTC",
   "offline": false,
   "sources": [
     "✅ 天行KEY已配置(145c****)",
     "天行数据·财经/国内",
     "GDELT·医药行业产业政策与进展",
+    "GDELT·消费产业政策与进展",
     "GDELT·其它重大政策及事件"
   ],
   "modules": [
@@ -39,7 +40,40 @@
     },
     {
       "name": "消费产业政策与进展",
-      "items": []
+      "items": [
+        {
+          "title": "China Consumer Stocks Near Decade Lows as AI Shares Surge",
+          "src": "econotimes.com",
+          "url": "http://www.econotimes.com/China-Consumer-Stocks-Near-Decade-Lows-as-AI-Shares-Surge-1753152",
+          "date": "9月27日",
+          "desc": "",
+          "dom": true
+        },
+        {
+          "title": "Payments rise as China major shopping promotion season starts",
+          "src": "china.org.cn",
+          "url": "http://www.china.org.cn/2026-10/22/content_118744129.shtml",
+          "date": "10月22日",
+          "desc": "",
+          "dom": true
+        },
+        {
+          "title": "China retail sales of goods , services up 2 . 6 pct in first three quarters",
+          "src": "en.people.cn",
+          "url": "http://en.people.cn/n3/2026/1019/c90000-20509945.html",
+          "date": "10月19日",
+          "desc": "",
+          "dom": true
+        },
+        {
+          "title": "2nd LD - Writethru : China retail sales strengthen in first three quarters as consumption upgrading continues",
+          "src": "bignewsnetwork.com",
+          "url": "http://www.bignewsnetwork.com/news/279385096/2nd-ld-writethru-china-retail-sales-strengthen-in-first-three-quarters-as-consumption-upgrading-continues",
+          "date": "10月19日",
+          "desc": "",
+          "dom": true
+        }
+      ]
     },
     {
       "name": "其它重大政策及事件",
