@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-19 16:06 UTC",
+  "updated": "2026-12-19 20:38 UTC",
   "offline": false,
   "sources": [
     "✅ 天行KEY已配置(145c****)",
@@ -16,9 +16,33 @@
         "date": "11月11日",
         "desc": "",
         "dom": true
+      },
+      {
+        "title": "FDA Launches Expedited IND Pilot Program , Begins Accepting Applications",
+        "src": "mondaq.com",
+        "url": "https://www.mondaq.com:443/unitedstates/healthcare/1847716/fda-launches-expedited-ind-pilot-program-begins-accepting-applications",
+        "date": "9月28日",
+        "desc": "",
+        "dom": false
+      },
+      {
+        "title": "Move Aside , Moderna : This mRNA Stock Is Sitting on a Cash Pile and a Deep Cancer Pipeline",
+        "src": "aol.com",
+        "url": "https://www.aol.com/articles/move-aside-moderna-mrna-stock-164300000.html",
+        "date": "10月17日",
+        "desc": "",
+        "dom": false
       }
     ],
     "海外FDA与全球进展": [
+      {
+        "title": "SOT106 Lands Dual FDA Designations for Osteosarcoma and Soft Tissue Sarcoma",
+        "src": "onclive.com",
+        "url": "https://www.onclive.com/view/sot106-lands-dual-fda-designations-for-osteosarcoma-and-soft-tissue-sarcoma",
+        "date": "9月28日",
+        "desc": "",
+        "dom": false
+      },
       {
         "title": "FDA Grants Accelerated Approval to Velexbru for Relapsed PCNSL",
         "src": "curetoday.com",
@@ -31,14 +55,6 @@
         "title": "FDA Approves First Treatment for MCT8 Deficiency",
         "src": "fda.gov",
         "url": "https://www.fda.gov/news-events/press-announcements/fda-approves-first-treatment-mct8-deficiency",
-        "date": "9月28日",
-        "desc": "",
-        "dom": false
-      },
-      {
-        "title": "FDA Flashback : GI Cancer Decisions and News From August 2026",
-        "src": "onclive.com",
-        "url": "https://www.onclive.com/view/fda-flashback-gi-cancer-decisions-and-news-from-august-2026",
         "date": "9月28日",
         "desc": "",
         "dom": false
