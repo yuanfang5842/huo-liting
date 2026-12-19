@@ -1,9 +1,10 @@
 {
-  "updated": "2026-12-19 11:06 UTC",
+  "updated": "2026-12-19 16:06 UTC",
   "offline": false,
   "sources": [
     "✅ 天行KEY已配置(145c****)",
     "天行数据·财经/国内",
+    "GDELT·商业航天产业政策与进展",
     "GDELT·医药行业产业政策与进展",
     "GDELT·消费产业政策与进展",
     "GDELT·其它重大政策及事件"
@@ -19,7 +20,48 @@
     },
     {
       "name": "商业航天产业政策与进展",
-      "items": []
+      "items": [
+        {
+          "title": "China CERES - 2 rocket returns to flight , placing four satellites into orbit",
+          "src": "globaltimes.cn",
+          "url": "https://www.globaltimes.cn/page/202611/1373836.shtml",
+          "date": "11月7日",
+          "desc": "",
+          "dom": true
+        },
+        {
+          "title": "China Long March rockets carry forward historic grit for new space exploration",
+          "src": "globaltimes.cn",
+          "url": "https://www.globaltimes.cn/page/202610/1372503.shtml",
+          "date": "10月18日",
+          "desc": "",
+          "dom": true
+        },
+        {
+          "title": "China launches 28th batch of internet satellites from Hainan",
+          "src": "thenews.com.pk",
+          "url": "https://www.thenews.com.pk/latest/1421238-china-launches-28th-batch-of-internet-satellites-from-hainan",
+          "date": "10月25日",
+          "desc": "",
+          "dom": true
+        },
+        {
+          "title": "Chinese Commercial Space Financing Set to Top 50 Billion Yuan in 2026 as Firms Race Toward IPOs",
+          "src": "chinatechnews.com",
+          "url": "https://www.chinatechnews.com/2026/11/30/133849-chinese-commercial-space-financing-set-to-top-50-billion-yuan-in-2026-as-firms-race-toward-ipos",
+          "date": "11月29日",
+          "desc": "",
+          "dom": true
+        },
+        {
+          "title": "Prediction : 2 Space Stocks That Could Join SpaceX and Rocket Lab in the Nasdaq - 100 by 2030",
+          "src": "fool.com",
+          "url": "https://www.fool.com/investing/2026/10/02/prediction-2-space-stocks-that-could-join-spacex-i/",
+          "date": "10月2日",
+          "desc": "",
+          "dom": false
+        }
+      ]
     },
     {
       "name": "新能源产业政策与进展",
@@ -35,6 +77,14 @@
           "date": "12月18日",
           "desc": "不少人注意到，最近走进有的定点零售药店，一张“职工医保个人账户支付白名单”贴在醒目位置，哪些能用个账刷、哪些不能刷，清清楚楚。记者从12月12日召开的全国医疗保障工作会议获悉：目前，已有22个省份明确个人账户在定点零售药店的支付边界。2026-12-1815:22",
           "dom": true
+        },
+        {
+          "title": "Ono Pharma Announces Settlement of U . S . Patent Infringement Litigation with Amgen Concerning OPDIVO® ( nivolumab ... - Pharma / BioTech / Nutrition - ONO Pharmaceutical Co ., Ltd",
+          "src": "newswiretoday.com",
+          "url": "https://www.newswiretoday.com/news/187299/",
+          "date": "11月26日",
+          "desc": "",
+          "dom": false
         }
       ]
     },
