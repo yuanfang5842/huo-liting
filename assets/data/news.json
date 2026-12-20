@@ -1,61 +1,19 @@
 {
-  "updated": "2026-12-19 20:38 UTC",
+  "updated": "2026-12-20 02:31 UTC",
   "offline": false,
   "sources": [
     "✅ 天行KEY已配置(145c****)",
     "天行数据·健康/国内",
-    "GDELT·国内新药/临床/科研",
     "GDELT·海外FDA与全球进展"
   ],
   "grouped": {
-    "国内新药/临床/科研": [
-      {
-        "title": "IASO Bio Announces NMPA IND Approval for IASO208 , Advancing Its In Vivo CAR - T Platform into Synchronized U . S .- China Clinical Development",
-        "src": "prnewswire.com",
-        "url": "https://www.prnewswire.com/news-releases/iaso-bio-announces-nmpa-ind-approval-for-iaso208-advancing-its-in-vivo-car-t-platform-into-synchronized-uschina-clinical-development-302935962.html",
-        "date": "11月11日",
-        "desc": "",
-        "dom": true
-      },
-      {
-        "title": "FDA Launches Expedited IND Pilot Program , Begins Accepting Applications",
-        "src": "mondaq.com",
-        "url": "https://www.mondaq.com:443/unitedstates/healthcare/1847716/fda-launches-expedited-ind-pilot-program-begins-accepting-applications",
-        "date": "9月28日",
-        "desc": "",
-        "dom": false
-      },
-      {
-        "title": "Move Aside , Moderna : This mRNA Stock Is Sitting on a Cash Pile and a Deep Cancer Pipeline",
-        "src": "aol.com",
-        "url": "https://www.aol.com/articles/move-aside-moderna-mrna-stock-164300000.html",
-        "date": "10月17日",
-        "desc": "",
-        "dom": false
-      }
-    ],
+    "国内新药/临床/科研": [],
     "海外FDA与全球进展": [
       {
-        "title": "SOT106 Lands Dual FDA Designations for Osteosarcoma and Soft Tissue Sarcoma",
-        "src": "onclive.com",
-        "url": "https://www.onclive.com/view/sot106-lands-dual-fda-designations-for-osteosarcoma-and-soft-tissue-sarcoma",
-        "date": "9月28日",
-        "desc": "",
-        "dom": false
-      },
-      {
-        "title": "FDA Grants Accelerated Approval to Velexbru for Relapsed PCNSL",
-        "src": "curetoday.com",
-        "url": "https://www.curetoday.com/view/fda-grants-accelerated-approval-to-velexbru-for-relapsed-pcnsl",
-        "date": "12月3日",
-        "desc": "",
-        "dom": false
-      },
-      {
-        "title": "FDA Approves First Treatment for MCT8 Deficiency",
-        "src": "fda.gov",
-        "url": "https://www.fda.gov/news-events/press-announcements/fda-approves-first-treatment-mct8-deficiency",
-        "date": "9月28日",
+        "title": "PIMJETMI® ( pimicotinib ) Developed by Abbisko Therapeutics and Licensed by Merck KGaA , Darmstadt , Germany Receive U . S . FDA Approval for TGCT",
+        "src": "manilatimes.net",
+        "url": "https://www.manilatimes.net/2026/11/11/tmt-newswire/pr-newswire/pimjetmi-pimicotinib-developed-by-abbisko-therapeutics-and-licensed-by-merck-kgaa-darmstadt-germany-receive-us-fda-approval-for-tgct/2467209",
+        "date": "11月11日",
         "desc": "",
         "dom": false
       }
