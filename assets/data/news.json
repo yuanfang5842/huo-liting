@@ -1,49 +1,13 @@
 {
-  "updated": "2026-12-20 11:16 UTC",
-  "offline": false,
+  "updated": "2026-12-20 16:24 UTC",
+  "offline": true,
   "sources": [
     "✅ 天行KEY已配置(145c****)",
-    "天行数据·健康/国内",
-    "GDELT·国内新药/临床/科研",
-    "GDELT·海外FDA与全球进展"
+    "天行数据·健康/国内"
   ],
   "grouped": {
-    "国内新药/临床/科研": [
-      {
-        "title": "IASO Bio Announces NMPA IND Approval for IASO208 , Advancing Its In Vivo CAR - T Platform into Synchronized U . S .- China Clinical Development",
-        "src": "prnewswire.com",
-        "url": "https://www.prnewswire.com/news-releases/iaso-bio-announces-nmpa-ind-approval-for-iaso208-advancing-its-in-vivo-car-t-platform-into-synchronized-uschina-clinical-development-302935962.html",
-        "date": "11月11日",
-        "desc": "",
-        "dom": true
-      }
-    ],
-    "海外FDA与全球进展": [
-      {
-        "title": "FDA Grants Accelerated Approval to Velexbru for Relapsed PCNSL",
-        "src": "curetoday.com",
-        "url": "https://www.curetoday.com/view/fda-grants-accelerated-approval-to-velexbru-for-relapsed-pcnsl",
-        "date": "12月3日",
-        "desc": "",
-        "dom": false
-      },
-      {
-        "title": "FDA Approves First Treatment for MCT8 Deficiency",
-        "src": "fda.gov",
-        "url": "https://www.fda.gov/news-events/press-announcements/fda-approves-first-treatment-mct8-deficiency",
-        "date": "9月28日",
-        "desc": "",
-        "dom": false
-      },
-      {
-        "title": "FDA Flashback : GI Cancer Decisions and News From August 2026",
-        "src": "onclive.com",
-        "url": "https://www.onclive.com/view/fda-flashback-gi-cancer-decisions-and-news-from-august-2026",
-        "date": "9月28日",
-        "desc": "",
-        "dom": false
-      }
-    ],
+    "国内新药/临床/科研": [],
+    "海外FDA与全球进展": [],
     "政策/医保/行业": []
   }
 }
