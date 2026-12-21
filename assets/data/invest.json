@@ -1,9 +1,10 @@
 {
-  "updated": "2026-12-20 20:49 UTC",
+  "updated": "2026-12-21 02:50 UTC",
   "offline": false,
   "sources": [
     "✅ 天行KEY已配置(145c****)",
     "天行数据·财经/国内",
+    "GDELT·新能源产业政策与进展",
     "GDELT·医药行业产业政策与进展",
     "GDELT·消费产业政策与进展",
     "GDELT·其它重大政策及事件"
@@ -23,7 +24,16 @@
     },
     {
       "name": "新能源产业政策与进展",
-      "items": []
+      "items": [
+        {
+          "title": "我国首列锂电池通用集装箱专列开行",
+          "src": "中华国内",
+          "url": "https://news.china.com/domestic/945/20261221/50065805.html",
+          "date": "12月21日",
+          "desc": "",
+          "dom": true
+        }
+      ]
     },
     {
       "name": "医药行业产业政策与进展",
@@ -35,36 +45,12 @@
           "date": "12月18日",
           "desc": "不少人注意到，最近走进有的定点零售药店，一张“职工医保个人账户支付白名单”贴在醒目位置，哪些能用个账刷、哪些不能刷，清清楚楚。记者从12月12日召开的全国医疗保障工作会议获悉：目前，已有22个省份明确个人账户在定点零售药店的支付边界。2026-12-1815:22",
           "dom": true
-        },
-        {
-          "title": "Ono Pharma Announces Settlement of U . S . Patent Infringement Litigation with Amgen Concerning OPDIVO® ( nivolumab ... - Pharma / BioTech / Nutrition - ONO Pharmaceutical Co ., Ltd",
-          "src": "newswiretoday.com",
-          "url": "https://www.newswiretoday.com/news/187299/",
-          "date": "11月26日",
-          "desc": "",
-          "dom": false
         }
       ]
     },
     {
       "name": "消费产业政策与进展",
       "items": [
-        {
-          "title": "寄递服务“小切口”持续撬动消费“大市场”",
-          "src": "中华国内",
-          "url": "https://news.china.com/domestic/945/20261220/50063949.html",
-          "date": "12月20日",
-          "desc": "",
-          "dom": true
-        },
-        {
-          "title": "China Consumer Stocks Near Decade Lows as AI Shares Surge",
-          "src": "econotimes.com",
-          "url": "http://www.econotimes.com/China-Consumer-Stocks-Near-Decade-Lows-as-AI-Shares-Surge-1753152",
-          "date": "9月27日",
-          "desc": "",
-          "dom": true
-        },
         {
           "title": "Payments rise as China major shopping promotion season starts",
           "src": "china.org.cn",
@@ -77,6 +63,14 @@
           "title": "China retail sales of goods , services up 2 . 6 pct in first three quarters",
           "src": "en.people.cn",
           "url": "http://en.people.cn/n3/2026/1019/c90000-20509945.html",
+          "date": "10月19日",
+          "desc": "",
+          "dom": true
+        },
+        {
+          "title": "2nd LD - Writethru : China retail sales strengthen in first three quarters as consumption upgrading continues",
+          "src": "bignewsnetwork.com",
+          "url": "http://www.bignewsnetwork.com/news/279385096/2nd-ld-writethru-china-retail-sales-strengthen-in-first-three-quarters-as-consumption-upgrading-continues",
           "date": "10月19日",
           "desc": "",
           "dom": true
