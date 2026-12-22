@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-21 23:51 UTC",
+  "updated": "2026-12-22 04:32 UTC",
   "offline": false,
   "sources": [
     "✅ 天行KEY已配置(145c****)",
@@ -17,6 +17,14 @@
         "date": "11月11日",
         "desc": "",
         "dom": true
+      },
+      {
+        "title": "Move Aside , Moderna : This mRNA Stock Is Sitting on a Cash Pile and a Deep Cancer Pipeline",
+        "src": "aol.com",
+        "url": "https://www.aol.com/articles/move-aside-moderna-mrna-stock-164300000.html",
+        "date": "10月17日",
+        "desc": "",
+        "dom": false
       }
     ],
     "海外FDA与全球进展": [
@@ -29,18 +37,18 @@
         "dom": false
       },
       {
-        "title": "FDA Approves First Treatment for MCT8 Deficiency",
-        "src": "fda.gov",
-        "url": "https://www.fda.gov/news-events/press-announcements/fda-approves-first-treatment-mct8-deficiency",
-        "date": "9月28日",
+        "title": "FDA approves first new hormone therapy for early - stage breast cancer in more than 20",
+        "src": "ynetnews.com",
+        "url": "https://www.ynetnews.com/health_science/article/hy0iru9kxx",
+        "date": "11月30日",
         "desc": "",
         "dom": false
       },
       {
-        "title": "FDA Flashback : GI Cancer Decisions and News From August 2026",
-        "src": "onclive.com",
-        "url": "https://www.onclive.com/view/fda-flashback-gi-cancer-decisions-and-news-from-august-2026",
-        "date": "9月28日",
+        "title": "Tiziana Seeks FDA Orphan Drug Designation For Intranasal Foralumab",
+        "src": "rttnews.com",
+        "url": "https://www.rttnews.com/3695293/tiziana-seeks-fda-orphan-drug-designation-for-intranasal-foralumab.aspx",
+        "date": "9月30日",
         "desc": "",
         "dom": false
       }
