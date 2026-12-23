@@ -1,19 +1,37 @@
 {
-  "updated": "2026-12-23 03:46 UTC",
+  "updated": "2026-12-23 12:46 UTC",
   "offline": false,
   "sources": [
     "✅ 天行KEY已配置(145c****)",
     "天行数据·健康/国内",
+    "GDELT·国内新药/临床/科研",
     "GDELT·海外FDA与全球进展"
   ],
   "grouped": {
-    "国内新药/临床/科研": [],
+    "国内新药/临床/科研": [
+      {
+        "title": "Move Aside , Moderna : This mRNA Stock Is Sitting on a Cash Pile and a Deep Cancer Pipeline",
+        "src": "aol.com",
+        "url": "https://www.aol.com/articles/move-aside-moderna-mrna-stock-164300000.html",
+        "date": "10月17日",
+        "desc": "",
+        "dom": false
+      }
+    ],
     "海外FDA与全球进展": [
       {
-        "title": "PIMJETMI® ( pimicotinib ) Developed by Abbisko Therapeutics and Licensed by Merck KGaA , Darmstadt , Germany Receive U . S . FDA Approval for TGCT",
-        "src": "manilatimes.net",
-        "url": "https://www.manilatimes.net/2026/11/11/tmt-newswire/pr-newswire/pimjetmi-pimicotinib-developed-by-abbisko-therapeutics-and-licensed-by-merck-kgaa-darmstadt-germany-receive-us-fda-approval-for-tgct/2467209",
-        "date": "11月11日",
+        "title": "The FDA Calendar Smart Money Never Ignores",
+        "src": "investorplace.com",
+        "url": "https://investorplace.com/2026/10/fda-calendar-smart-money/",
+        "date": "10月19日",
+        "desc": "",
+        "dom": false
+      },
+      {
+        "title": "FDA clears first age - reversal gene therapy trial for vision loss",
+        "src": "thenews.com.pk",
+        "url": "https://www.thenews.com.pk/latest/1424677-fda-clears-first-age-reversal-gene-therapy-trial-for-vision-loss",
+        "date": "11月22日",
         "desc": "",
         "dom": false
       }
