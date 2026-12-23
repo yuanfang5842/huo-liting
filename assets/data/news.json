@@ -1,59 +1,23 @@
 {
-  "updated": "2026-12-22 22:33 UTC",
+  "updated": "2026-12-23 03:46 UTC",
   "offline": false,
   "sources": [
     "✅ 天行KEY已配置(145c****)",
     "天行数据·健康/国内",
-    "GDELT·国内新药/临床/科研",
-    "GDELT·海外FDA与全球进展",
-    "GDELT·政策/医保/行业"
+    "GDELT·海外FDA与全球进展"
   ],
   "grouped": {
-    "国内新药/临床/科研": [
-      {
-        "title": "IASO Bio Announces NMPA IND Approval for IASO208 , Advancing Its In Vivo CAR - T Platform into Synchronized U . S .- China Clinical Development",
-        "src": "prnewswire.com",
-        "url": "https://www.prnewswire.com/news-releases/iaso-bio-announces-nmpa-ind-approval-for-iaso208-advancing-its-in-vivo-car-t-platform-into-synchronized-uschina-clinical-development-302935962.html",
-        "date": "11月11日",
-        "desc": "",
-        "dom": true
-      }
-    ],
+    "国内新药/临床/科研": [],
     "海外FDA与全球进展": [
       {
-        "title": "FDA Grants Accelerated Approval to Velexbru for Relapsed PCNSL",
-        "src": "curetoday.com",
-        "url": "https://www.curetoday.com/view/fda-grants-accelerated-approval-to-velexbru-for-relapsed-pcnsl",
-        "date": "12月3日",
-        "desc": "",
-        "dom": false
-      },
-      {
-        "title": "FDA approves first new hormone therapy for early - stage breast cancer in more than 20",
-        "src": "ynetnews.com",
-        "url": "https://www.ynetnews.com/health_science/article/hy0iru9kxx",
-        "date": "11月30日",
-        "desc": "",
-        "dom": false
-      },
-      {
-        "title": "Tiziana Seeks FDA Orphan Drug Designation For Intranasal Foralumab",
-        "src": "rttnews.com",
-        "url": "https://www.rttnews.com/3695293/tiziana-seeks-fda-orphan-drug-designation-for-intranasal-foralumab.aspx",
-        "date": "9月30日",
+        "title": "PIMJETMI® ( pimicotinib ) Developed by Abbisko Therapeutics and Licensed by Merck KGaA , Darmstadt , Germany Receive U . S . FDA Approval for TGCT",
+        "src": "manilatimes.net",
+        "url": "https://www.manilatimes.net/2026/11/11/tmt-newswire/pr-newswire/pimjetmi-pimicotinib-developed-by-abbisko-therapeutics-and-licensed-by-merck-kgaa-darmstadt-germany-receive-us-fda-approval-for-tgct/2467209",
+        "date": "11月11日",
         "desc": "",
         "dom": false
       }
     ],
-    "政策/医保/行业": [
-      {
-        "title": "小城医院更需医护人员而非科研精英 医院规培标准该不该分地域",
-        "src": "中华国内",
-        "url": "https://news.china.com/socialgd/10000169/20261221/50068874.html",
-        "date": "12月21日",
-        "desc": "",
-        "dom": true
-      }
-    ]
+    "政策/医保/行业": []
   }
 }
