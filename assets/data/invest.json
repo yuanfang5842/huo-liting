@@ -1,12 +1,10 @@
 {
-  "updated": "2026-12-23 22:20 UTC",
+  "updated": "2026-12-24 03:50 UTC",
   "offline": false,
   "sources": [
     "✅ 天行KEY已配置(145c****)",
     "天行数据·财经/国内",
     "GDELT·半导体产业政策与进展及风险",
-    "GDELT·商业航天产业政策与进展",
-    "GDELT·新能源产业政策与进展",
     "GDELT·消费产业政策与进展",
     "GDELT·其它重大政策及事件"
   ],
@@ -19,88 +17,22 @@
       "name": "半导体产业政策与进展及风险",
       "items": [
         {
-          "title": "半导体产业链攻坚深化 湿法清洗设备迎来验证窗口",
-          "src": "中华国内",
-          "url": "https://news.china.com/socialgd/10000169/20261223/50078822.html",
-          "date": "12月23日",
+          "title": "Elon Musk says ASML and other critical semiconductor equipment suppliers will expedite shipments to Terafab facility targets volume chip production by Q3 - Q4 , 2028 , in  highly aspirational  timeline",
+          "src": "tomshardware.com",
+          "url": "https://www.tomshardware.com/tech-industry/semiconductors/elon-musk-says-asml-and-other-critical-semiconductor-equipment-suppliers-will-expedite-shipments-to-terafab-facility-targets-volume-chip-production-by-q3-q4-2028-in-highly-aspirational-timeline",
+          "date": "10月21日",
           "desc": "",
-          "dom": true
+          "dom": false
         }
       ]
     },
     {
       "name": "商业航天产业政策与进展",
-      "items": [
-        {
-          "title": "China CERES - 2 rocket returns to flight , placing four satellites into orbit",
-          "src": "globaltimes.cn",
-          "url": "https://www.globaltimes.cn/page/202611/1373836.shtml",
-          "date": "11月7日",
-          "desc": "",
-          "dom": true
-        },
-        {
-          "title": "China Long March rockets carry forward historic grit for new space exploration",
-          "src": "globaltimes.cn",
-          "url": "https://www.globaltimes.cn/page/202610/1372503.shtml",
-          "date": "10月18日",
-          "desc": "",
-          "dom": true
-        },
-        {
-          "title": "China launches 28th batch of internet satellites from Hainan",
-          "src": "thenews.com.pk",
-          "url": "https://www.thenews.com.pk/latest/1421238-china-launches-28th-batch-of-internet-satellites-from-hainan",
-          "date": "10月25日",
-          "desc": "",
-          "dom": true
-        },
-        {
-          "title": "Chinese Commercial Space Financing Set to Top 50 Billion Yuan in 2026 as Firms Race Toward IPOs",
-          "src": "chinatechnews.com",
-          "url": "https://www.chinatechnews.com/2026/11/30/133849-chinese-commercial-space-financing-set-to-top-50-billion-yuan-in-2026-as-firms-race-toward-ipos",
-          "date": "11月29日",
-          "desc": "",
-          "dom": true
-        },
-        {
-          "title": "Prediction : 2 Space Stocks That Could Join SpaceX and Rocket Lab in the Nasdaq - 100 by 2030",
-          "src": "fool.com",
-          "url": "https://www.fool.com/investing/2026/10/02/prediction-2-space-stocks-that-could-join-spacex-i/",
-          "date": "10月2日",
-          "desc": "",
-          "dom": false
-        }
-      ]
+      "items": []
     },
     {
       "name": "新能源产业政策与进展",
-      "items": [
-        {
-          "title": "Ganfeng Lithium Net profit for first three quarters surged 195 times year - on - year",
-          "src": "autonews.gasgoo.com",
-          "url": "https://autonews.gasgoo.com/articles/ev/ganfeng-lithium-net-profit-for-first-three-quarters-surged-195-times-year-on-year-2111353166137802752",
-          "date": "10月17日",
-          "desc": "",
-          "dom": true
-        },
-        {
-          "title": "Energy storage driving global green transition",
-          "src": "europe.chinadaily.com.cn",
-          "url": "http://europe.chinadaily.com.cn/a/202610/17/WS6ad2ae71e4b06d4aa0563473.html",
-          "date": "10月17日",
-          "desc": "",
-          "dom": true
-        },
-        {
-          "title": "Global Battery Electrolyte Market to Reach USD 50 . 98 Bn . by 2034 as EV Expansion , Grid - Scale Energy Storage and Next - Generation Battery Technologies Accelerate Demand Maximize Market Research Reports",
-          "src": "prnewswire.com",
-          "url": "https://www.prnewswire.com/news-releases/global-battery-electrolyte-market-to-reach-usd-50-98-bn-by-2034-as-ev-expansion-grid-scale-energy-storage-and-next-generation-battery-technologies-accelerate-demand-maximize-market-research-reports-302894415.html",
-          "date": "9月30日",
-          "desc": "",
-          "dom": false
-        }
-      ]
+      "items": []
     },
     {
       "name": "医药行业产业政策与进展",
@@ -123,6 +55,14 @@
       "name": "其它重大政策及事件",
       "items": [
         {
+          "title": "2026年终盘点：当AI开始挑战边界，我们该拥抱何种明天",
+          "src": "中国日报财经",
+          "url": "//caijing.chinadaily.com.cn/a/202612/24/WS6b2c7296e4b0e14252fd2fe5.html",
+          "date": "12月24日",
+          "desc": "回顾2026年，AI已不只是办公与创作的效率工具，而是持续闯入基础数学、生命科学等前沿地带，用一系列标志性事件，不断刷新着自身能力的上限。2026-12-2409:17",
+          "dom": true
+        },
+        {
           "title": "C财经 | 外资加码中国高技术产业 亮眼数据印证产业升级实力",
           "src": "中国日报财经",
           "url": "//caijing.chinadaily.com.cn/a/202612/23/WS6a9143c9e4b09a165c786a99.html",
@@ -144,14 +84,6 @@
           "url": "//caijing.chinadaily.com.cn/a/202612/23/WS6b2b34afe4b0e14252fd2d94.html",
           "date": "12月23日",
           "desc": "2026-12-2310:40",
-          "dom": true
-        },
-        {
-          "title": "欧盟试图发展“工业AI”摆脱落后现状",
-          "src": "中国日报财经",
-          "url": "//caijing.chinadaily.com.cn/a/202612/23/WS6b2b350be4b0e14252fd2d96.html",
-          "date": "12月23日",
-          "desc": "2026-12-2310:42",
           "dom": true
         }
       ]
