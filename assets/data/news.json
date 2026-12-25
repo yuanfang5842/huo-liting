@@ -1,13 +1,51 @@
 {
-  "updated": "2026-12-25 12:43 UTC",
-  "offline": true,
+  "updated": "2026-12-25 22:14 UTC",
+  "offline": false,
   "sources": [
     "✅ 天行KEY已配置(145c****)",
-    "天行数据·健康/国内"
+    "天行数据·健康/国内",
+    "GDELT·国内新药/临床/科研",
+    "GDELT·海外FDA与全球进展",
+    "GDELT·政策/医保/行业"
   ],
   "grouped": {
-    "国内新药/临床/科研": [],
-    "海外FDA与全球进展": [],
-    "政策/医保/行业": []
+    "国内新药/临床/科研": [
+      {
+        "title": "Move Aside , Moderna : This mRNA Stock Is Sitting on a Cash Pile and a Deep Cancer Pipeline",
+        "src": "aol.com",
+        "url": "https://www.aol.com/articles/move-aside-moderna-mrna-stock-164300000.html",
+        "date": "10月17日",
+        "desc": "",
+        "dom": false
+      }
+    ],
+    "海外FDA与全球进展": [
+      {
+        "title": "The FDA Calendar Smart Money Never Ignores",
+        "src": "investorplace.com",
+        "url": "https://investorplace.com/2026/10/fda-calendar-smart-money/",
+        "date": "10月19日",
+        "desc": "",
+        "dom": false
+      },
+      {
+        "title": "FDA clears first age - reversal gene therapy trial for vision loss",
+        "src": "thenews.com.pk",
+        "url": "https://www.thenews.com.pk/latest/1424677-fda-clears-first-age-reversal-gene-therapy-trial-for-vision-loss",
+        "date": "11月22日",
+        "desc": "",
+        "dom": false
+      }
+    ],
+    "政策/医保/行业": [
+      {
+        "title": "医生提醒：失温的隐匿性更危险 防寒保暖不容忽视",
+        "src": "中华国内",
+        "url": "https://news.china.com/socialgd/10000169/20261225/50087940.html",
+        "date": "12月25日",
+        "desc": "",
+        "dom": true
+      }
+    ]
   }
 }

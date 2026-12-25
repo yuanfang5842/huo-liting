@@ -1,12 +1,10 @@
 {
-  "updated": "2026-12-25 12:43 UTC",
+  "updated": "2026-12-25 22:14 UTC",
   "offline": false,
   "sources": [
     "✅ 天行KEY已配置(145c****)",
     "天行数据·财经/国内",
     "GDELT·半导体产业政策与进展及风险",
-    "GDELT·商业航天产业政策与进展",
-    "GDELT·新能源产业政策与进展",
     "GDELT·医药行业产业政策与进展",
     "GDELT·消费产业政策与进展",
     "GDELT·其它重大政策及事件"
@@ -39,85 +37,11 @@
     },
     {
       "name": "商业航天产业政策与进展",
-      "items": [
-        {
-          "title": "China CERES - 2 rocket returns to flight , placing four satellites into orbit",
-          "src": "globaltimes.cn",
-          "url": "https://www.globaltimes.cn/page/202611/1373836.shtml",
-          "date": "11月7日",
-          "desc": "",
-          "dom": true
-        },
-        {
-          "title": "China Long March rockets carry forward historic grit for new space exploration",
-          "src": "globaltimes.cn",
-          "url": "https://www.globaltimes.cn/page/202610/1372503.shtml",
-          "date": "10月18日",
-          "desc": "",
-          "dom": true
-        },
-        {
-          "title": "China launches 28th batch of internet satellites from Hainan",
-          "src": "thenews.com.pk",
-          "url": "https://www.thenews.com.pk/latest/1421238-china-launches-28th-batch-of-internet-satellites-from-hainan",
-          "date": "10月25日",
-          "desc": "",
-          "dom": true
-        },
-        {
-          "title": "Chinese Commercial Space Financing Set to Top 50 Billion Yuan in 2026 as Firms Race Toward IPOs",
-          "src": "chinatechnews.com",
-          "url": "https://www.chinatechnews.com/2026/11/30/133849-chinese-commercial-space-financing-set-to-top-50-billion-yuan-in-2026-as-firms-race-toward-ipos",
-          "date": "11月29日",
-          "desc": "",
-          "dom": true
-        },
-        {
-          "title": "Prediction : 2 Space Stocks That Could Join SpaceX and Rocket Lab in the Nasdaq - 100 by 2030",
-          "src": "fool.com",
-          "url": "https://www.fool.com/investing/2026/10/02/prediction-2-space-stocks-that-could-join-spacex-i/",
-          "date": "10月2日",
-          "desc": "",
-          "dom": false
-        }
-      ]
+      "items": []
     },
     {
       "name": "新能源产业政策与进展",
-      "items": [
-        {
-          "title": "Ganfeng Lithium Net profit for first three quarters surged 195 times year - on - year",
-          "src": "autonews.gasgoo.com",
-          "url": "https://autonews.gasgoo.com/articles/ev/ganfeng-lithium-net-profit-for-first-three-quarters-surged-195-times-year-on-year-2111353166137802752",
-          "date": "10月17日",
-          "desc": "",
-          "dom": true
-        },
-        {
-          "title": "Energy storage driving global green transition",
-          "src": "europe.chinadaily.com.cn",
-          "url": "http://europe.chinadaily.com.cn/a/202610/17/WS6ad2ae71e4b06d4aa0563473.html",
-          "date": "10月17日",
-          "desc": "",
-          "dom": true
-        },
-        {
-          "title": "China Targets Solid - State Battery Dominance by 2030",
-          "src": "oilprice.com",
-          "url": "https://oilprice.com/Energy/Energy-General/China-Targets-Solid-State-Battery-Dominance-by-2030.html",
-          "date": "10月2日",
-          "desc": "",
-          "dom": true
-        },
-        {
-          "title": "World First Certified BESS Made With Used EV Batteries Unveiled – NaturalNews . com",
-          "src": "naturalnews.com",
-          "url": "https://www.naturalnews.com/2026-11-26-bess-made-with-used-ev-batteries-unveiled.html",
-          "date": "11月27日",
-          "desc": "",
-          "dom": false
-        }
-      ]
+      "items": []
     },
     {
       "name": "医药行业产业政策与进展",
@@ -157,14 +81,6 @@
       "name": "其它重大政策及事件",
       "items": [
         {
-          "title": "央行：12月25日将开展2000亿元1年期MLF操作 维持流动性充裕",
-          "src": "中华国内",
-          "url": "https://news.china.com/socialgd/10000169/20261225/50084044.html",
-          "date": "12月25日",
-          "desc": "",
-          "dom": true
-        },
-        {
           "title": "进一步优化民营经济发展环境 多部门作出部署",
           "src": "中国日报财经",
           "url": "//caijing.chinadaily.com.cn/a/202612/25/WS6b2de9dde4b0e14252fd3304.html",
@@ -189,12 +105,12 @@
           "dom": true
         },
         {
-          "title": "PBOC is expected to set the USD / CNY reference rate at 6 . 6757 – Reuters estimate",
-          "src": "investinglive.com",
-          "url": "https://investinglive.com/central-banks/pboc-is-expected-to-set-the-usd-cny-reference-rate-at-6-6757-reuters-estimate/",
-          "date": "11月24日",
-          "desc": "",
-          "dom": false
+          "title": "C财经｜OpenAI从大模型切入硬件赛道，要靠中国供应链补齐“关键一环”？",
+          "src": "中国日报财经",
+          "url": "//caijing.chinadaily.com.cn/a/202612/18/WS6b248cd9e4b0e14252fd22ce.html",
+          "date": "12月18日",
+          "desc": "从我国高水平制度型开放及成熟的消费电子制造供应链中，可窥探一二。2026-12-1809:31",
+          "dom": true
         }
       ]
     }
