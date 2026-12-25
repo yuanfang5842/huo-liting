@@ -1,29 +1,20 @@
 {
-  "updated": "2026-12-25 03:34 UTC",
+  "updated": "2026-12-25 12:43 UTC",
   "offline": false,
   "sources": [
     "✅ 天行KEY已配置(145c****)",
     "天行数据·财经/国内",
-    "GDELT·昨日美股等国外股市表现",
     "GDELT·半导体产业政策与进展及风险",
     "GDELT·商业航天产业政策与进展",
     "GDELT·新能源产业政策与进展",
+    "GDELT·医药行业产业政策与进展",
     "GDELT·消费产业政策与进展",
     "GDELT·其它重大政策及事件"
   ],
   "modules": [
     {
       "name": "昨日美股等国外股市表现",
-      "items": [
-        {
-          "title": "搞好股市也是捂好千家万户的钱袋子 牵动亿万家庭资产预期",
-          "src": "中华国内",
-          "url": "https://news.china.com/socialgd/10000169/20261225/50084069.html",
-          "date": "12月25日",
-          "desc": "",
-          "dom": true
-        }
-      ]
+      "items": []
     },
     {
       "name": "半导体产业政策与进展及风险",
@@ -130,41 +121,34 @@
     },
     {
       "name": "医药行业产业政策与进展",
-      "items": []
+      "items": [
+        {
+          "title": "医保目录“上新” 这些药纳入报销范围",
+          "src": "中国日报财经",
+          "url": "//caijing.chinadaily.com.cn/a/202612/25/WS6b2de9d7e4b0e14252fd3303.html",
+          "date": "12月25日",
+          "desc": "2026-12-2511:55",
+          "dom": true
+        }
+      ]
     },
     {
       "name": "消费产业政策与进展",
       "items": [
         {
-          "title": "商务部：前11个月消费品以旧换新带动销售超2.2万亿元",
+          "title": "商务部：明年将进一步优化消费品以旧换新实施机制",
           "src": "中国日报财经",
-          "url": "//caijing.chinadaily.com.cn/a/202612/23/WS6b2b340fe4b0e14252fd2d8f.html",
-          "date": "12月23日",
-          "desc": "2026-12-2310:37",
+          "url": "//caijing.chinadaily.com.cn/a/202612/25/WS6b2dea8be4b0e14252fd3307.html",
+          "date": "12月25日",
+          "desc": "2026-12-2512:00",
           "dom": true
         },
         {
-          "title": "Payments rise as China major shopping promotion season starts",
-          "src": "china.org.cn",
-          "url": "http://www.china.org.cn/2026-10/22/content_118744129.shtml",
-          "date": "10月22日",
-          "desc": "",
-          "dom": true
-        },
-        {
-          "title": "China retail sales of goods , services up 2 . 6 pct in first three quarters",
-          "src": "en.people.cn",
-          "url": "http://en.people.cn/n3/2026/1019/c90000-20509945.html",
-          "date": "10月19日",
-          "desc": "",
-          "dom": true
-        },
-        {
-          "title": "2nd LD - Writethru : China retail sales strengthen in first three quarters as consumption upgrading continues",
-          "src": "bignewsnetwork.com",
-          "url": "http://www.bignewsnetwork.com/news/279385096/2nd-ld-writethru-china-retail-sales-strengthen-in-first-three-quarters-as-consumption-upgrading-continues",
-          "date": "10月19日",
-          "desc": "",
+          "title": "C财经 | 天空也能变成生意？低空文旅打开新市场",
+          "src": "中国日报财经",
+          "url": "//caijing.chinadaily.com.cn/a/202612/18/WS6b248ef6e4b0e14252fd22e4.html",
+          "date": "12月18日",
+          "desc": "曾经属于专业航空领域的飞行体验，正逐渐成为文旅市场的新产品。2026-12-1809:40",
           "dom": true
         }
       ]
@@ -181,27 +165,27 @@
           "dom": true
         },
         {
-          "title": "今年育儿补贴已发放超过2900万人 明年1月4日开启新一年度申请",
+          "title": "进一步优化民营经济发展环境 多部门作出部署",
           "src": "中国日报财经",
-          "url": "//caijing.chinadaily.com.cn/a/202612/24/WS6b2c8b22e4b0e14252fd3041.html",
-          "date": "12月24日",
-          "desc": "2026-12-2411:01",
+          "url": "//caijing.chinadaily.com.cn/a/202612/25/WS6b2de9dde4b0e14252fd3304.html",
+          "date": "12月25日",
+          "desc": "2026-12-2511:57",
           "dom": true
         },
         {
-          "title": "国家发展改革委向民营企业推介46个投资项目",
+          "title": "我国将试点实施“学位+急需高层次人才培养专项”",
           "src": "中国日报财经",
-          "url": "//caijing.chinadaily.com.cn/a/202612/24/WS6b2c8b61e4b0e14252fd3043.html",
-          "date": "12月24日",
-          "desc": "2026-12-2411:02",
+          "url": "//caijing.chinadaily.com.cn/a/202612/25/WS6b2dead3e4b0e14252fd3309.html",
+          "date": "12月25日",
+          "desc": "2026-12-2512:02",
           "dom": true
         },
         {
-          "title": "A股分红连续五年超2万亿元 长效回报机制日趋成熟",
+          "title": "C财经｜安全标准又升级，刚买的3C充电宝还能用吗？",
           "src": "中国日报财经",
-          "url": "//caijing.chinadaily.com.cn/a/202612/24/WS6b2c8bede4b0e14252fd3046.html",
-          "date": "12月24日",
-          "desc": "2026-12-2411:03",
+          "url": "//caijing.chinadaily.com.cn/a/202612/18/WS6b248cf2e4b0e14252fd22d0.html",
+          "date": "12月18日",
+          "desc": "民航的征求意见稿显示，拟从2027年起，把“符合新国标”增加为乘机要求，但具体时间未定。2026-12-1808:00",
           "dom": true
         },
         {
