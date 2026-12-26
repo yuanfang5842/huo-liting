@@ -1,10 +1,11 @@
 {
-  "updated": "2026-12-25 22:14 UTC",
+  "updated": "2026-12-26 03:31 UTC",
   "offline": false,
   "sources": [
     "✅ 天行KEY已配置(145c****)",
     "天行数据·财经/国内",
     "GDELT·半导体产业政策与进展及风险",
+    "GDELT·商业航天产业政策与进展",
     "GDELT·医药行业产业政策与进展",
     "GDELT·消费产业政策与进展",
     "GDELT·其它重大政策及事件"
@@ -18,14 +19,6 @@
       "name": "半导体产业政策与进展及风险",
       "items": [
         {
-          "title": "特朗普惊爆台积电得州投资扩大20倍 与官方数据差距巨大",
-          "src": "中华国内",
-          "url": "https://news.china.com/socialgd/10000169/20261225/50084040.html",
-          "date": "12月25日",
-          "desc": "",
-          "dom": true
-        },
-        {
           "title": "Elon Musk says ASML and other critical semiconductor equipment suppliers will expedite shipments to Terafab facility targets volume chip production by Q3 - Q4 , 2028 , in  highly aspirational  timeline",
           "src": "tomshardware.com",
           "url": "https://www.tomshardware.com/tech-industry/semiconductors/elon-musk-says-asml-and-other-critical-semiconductor-equipment-suppliers-will-expedite-shipments-to-terafab-facility-targets-volume-chip-production-by-q3-q4-2028-in-highly-aspirational-timeline",
@@ -37,7 +30,16 @@
     },
     {
       "name": "商业航天产业政策与进展",
-      "items": []
+      "items": [
+        {
+          "title": "2027年度中国载人航天飞行任务12月24日公布",
+          "src": "中华国内",
+          "url": "https://news.china.com/domestic/945/20261226/50088173.html",
+          "date": "12月26日",
+          "desc": "",
+          "dom": true
+        }
+      ]
     },
     {
       "name": "新能源产业政策与进展",
@@ -73,6 +75,22 @@
           "url": "//caijing.chinadaily.com.cn/a/202612/18/WS6b248ef6e4b0e14252fd22e4.html",
           "date": "12月18日",
           "desc": "曾经属于专业航空领域的飞行体验，正逐渐成为文旅市场的新产品。2026-12-1809:40",
+          "dom": true
+        },
+        {
+          "title": "Payments rise as China major shopping promotion season starts",
+          "src": "china.org.cn",
+          "url": "http://www.china.org.cn/2026-10/22/content_118744129.shtml",
+          "date": "10月22日",
+          "desc": "",
+          "dom": true
+        },
+        {
+          "title": "China retail sales of goods , services up 2 . 6 pct in first three quarters",
+          "src": "en.people.cn",
+          "url": "http://en.people.cn/n3/2026/1019/c90000-20509945.html",
+          "date": "10月19日",
+          "desc": "",
           "dom": true
         }
       ]
