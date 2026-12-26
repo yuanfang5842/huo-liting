@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-26 11:59 UTC",
+  "updated": "2026-12-26 17:21 UTC",
   "offline": false,
   "sources": [
     "✅ 天行KEY已配置(145c****)",
@@ -55,6 +55,22 @@
           "date": "12月25日",
           "desc": "2026-12-2511:55",
           "dom": true
+        },
+        {
+          "title": "China to the fore in global pharma hunt for new drugs - People Daily Online",
+          "src": "en.people.cn",
+          "url": "https://en.people.cn/n3/2026/1204/c90000-20526067.html",
+          "date": "12月4日",
+          "desc": "",
+          "dom": true
+        },
+        {
+          "title": "Ono Pharma Announces Settlement of U . S . Patent Infringement Litigation with Amgen Concerning OPDIVO® ( nivolumab ... - Pharma / BioTech / Nutrition - ONO Pharmaceutical Co ., Ltd",
+          "src": "newswiretoday.com",
+          "url": "https://www.newswiretoday.com/news/187299/",
+          "date": "11月26日",
+          "desc": "",
+          "dom": false
         }
       ]
     },
@@ -129,6 +145,14 @@
           "date": "12月18日",
           "desc": "从我国高水平制度型开放及成熟的消费电子制造供应链中，可窥探一二。2026-12-1809:31",
           "dom": true
+        },
+        {
+          "title": "PBOC is expected to set the USD / CNY reference rate at 6 . 6757 – Reuters estimate",
+          "src": "investinglive.com",
+          "url": "https://investinglive.com/central-banks/pboc-is-expected-to-set-the-usd-cny-reference-rate-at-6-6757-reuters-estimate/",
+          "date": "11月24日",
+          "desc": "",
+          "dom": false
         }
       ]
     }
