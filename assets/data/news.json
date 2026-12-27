@@ -1,13 +1,57 @@
 {
-  "updated": "2026-12-27 12:12 UTC",
-  "offline": true,
+  "updated": "2026-12-27 21:37 UTC",
+  "offline": false,
   "sources": [
     "✅ 天行KEY已配置(145c****)",
-    "天行数据·健康/国内"
+    "天行数据·健康/国内",
+    "GDELT·国内新药/临床/科研",
+    "GDELT·海外FDA与全球进展"
   ],
   "grouped": {
-    "国内新药/临床/科研": [],
-    "海外FDA与全球进展": [],
+    "国内新药/临床/科研": [
+      {
+        "title": "IASO Bio Announces NMPA IND Approval for IASO208 , Advancing Its In Vivo CAR - T Platform into Synchronized U . S .- China Clinical Development",
+        "src": "prnewswire.com",
+        "url": "https://www.prnewswire.com/news-releases/iaso-bio-announces-nmpa-ind-approval-for-iaso208-advancing-its-in-vivo-car-t-platform-into-synchronized-uschina-clinical-development-302935962.html",
+        "date": "11月11日",
+        "desc": "",
+        "dom": true
+      },
+      {
+        "title": "Move Aside , Moderna : This mRNA Stock Is Sitting on a Cash Pile and a Deep Cancer Pipeline",
+        "src": "aol.com",
+        "url": "https://www.aol.com/articles/move-aside-moderna-mrna-stock-164300000.html",
+        "date": "10月17日",
+        "desc": "",
+        "dom": false
+      }
+    ],
+    "海外FDA与全球进展": [
+      {
+        "title": "The FDA Calendar Smart Money Never Ignores",
+        "src": "investorplace.com",
+        "url": "https://investorplace.com/2026/10/fda-calendar-smart-money/",
+        "date": "10月19日",
+        "desc": "",
+        "dom": false
+      },
+      {
+        "title": "FDA clears first age - reversal gene therapy trial for vision loss",
+        "src": "thenews.com.pk",
+        "url": "https://www.thenews.com.pk/latest/1424677-fda-clears-first-age-reversal-gene-therapy-trial-for-vision-loss",
+        "date": "11月22日",
+        "desc": "",
+        "dom": false
+      },
+      {
+        "title": "FDA Grants Accelerated Approval to Velexbru for Relapsed PCNSL",
+        "src": "curetoday.com",
+        "url": "https://www.curetoday.com/view/fda-grants-accelerated-approval-to-velexbru-for-relapsed-pcnsl",
+        "date": "12月3日",
+        "desc": "",
+        "dom": false
+      }
+    ],
     "政策/医保/行业": []
   }
 }

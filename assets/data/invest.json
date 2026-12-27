@@ -1,9 +1,10 @@
 {
-  "updated": "2026-12-27 12:12 UTC",
+  "updated": "2026-12-27 21:37 UTC",
   "offline": false,
   "sources": [
     "✅ 天行KEY已配置(145c****)",
     "天行数据·财经/国内",
+    "GDELT·商业航天产业政策与进展",
     "GDELT·医药行业产业政策与进展",
     "GDELT·消费产业政策与进展",
     "GDELT·其它重大政策及事件"
@@ -19,7 +20,48 @@
     },
     {
       "name": "商业航天产业政策与进展",
-      "items": []
+      "items": [
+        {
+          "title": "China CERES - 2 rocket returns to flight , placing four satellites into orbit",
+          "src": "globaltimes.cn",
+          "url": "https://www.globaltimes.cn/page/202611/1373836.shtml",
+          "date": "11月7日",
+          "desc": "",
+          "dom": true
+        },
+        {
+          "title": "China Long March rockets carry forward historic grit for new space exploration",
+          "src": "globaltimes.cn",
+          "url": "https://www.globaltimes.cn/page/202610/1372503.shtml",
+          "date": "10月18日",
+          "desc": "",
+          "dom": true
+        },
+        {
+          "title": "China launches 28th batch of internet satellites from Hainan",
+          "src": "thenews.com.pk",
+          "url": "https://www.thenews.com.pk/latest/1421238-china-launches-28th-batch-of-internet-satellites-from-hainan",
+          "date": "10月25日",
+          "desc": "",
+          "dom": true
+        },
+        {
+          "title": "Chinese Commercial Space Financing Set to Top 50 Billion Yuan in 2026 as Firms Race Toward IPOs",
+          "src": "chinatechnews.com",
+          "url": "https://www.chinatechnews.com/2026/11/30/133849-chinese-commercial-space-financing-set-to-top-50-billion-yuan-in-2026-as-firms-race-toward-ipos",
+          "date": "11月29日",
+          "desc": "",
+          "dom": true
+        },
+        {
+          "title": "Amazon Lost 40 Leo Satellites During This Failed Rocket Launch",
+          "src": "bgr.com",
+          "url": "https://www.bgr.com/2322800/how-amazon-lost-40-leo-satellites/",
+          "date": "11月20日",
+          "desc": "",
+          "dom": false
+        }
+      ]
     },
     {
       "name": "新能源产业政策与进展",
@@ -93,6 +135,14 @@
           "date": "12月18日",
           "desc": "从我国高水平制度型开放及成熟的消费电子制造供应链中，可窥探一二。2026-12-1809:31",
           "dom": true
+        },
+        {
+          "title": "PBOC is expected to set the USD / CNY reference rate at 6 . 6757 – Reuters estimate",
+          "src": "investinglive.com",
+          "url": "https://investinglive.com/central-banks/pboc-is-expected-to-set-the-usd-cny-reference-rate-at-6-6757-reuters-estimate/",
+          "date": "11月24日",
+          "desc": "",
+          "dom": false
         }
       ]
     }
