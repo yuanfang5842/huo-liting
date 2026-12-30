@@ -1,11 +1,10 @@
 {
-  "updated": "2026-12-30 03:52 UTC",
+  "updated": "2026-12-30 13:15 UTC",
   "offline": false,
   "sources": [
     "✅ 天行KEY已配置(145c****)",
     "天行数据·财经/国内",
     "GDELT·半导体产业政策与进展及风险",
-    "GDELT·新能源产业政策与进展",
     "GDELT·医药行业产业政策与进展",
     "GDELT·消费产业政策与进展",
     "GDELT·其它重大政策及事件"
@@ -34,43 +33,26 @@
     },
     {
       "name": "新能源产业政策与进展",
-      "items": [
-        {
-          "title": "Ganfeng Lithium Net profit for first three quarters surged 195 times year - on - year",
-          "src": "autonews.gasgoo.com",
-          "url": "https://autonews.gasgoo.com/articles/ev/ganfeng-lithium-net-profit-for-first-three-quarters-surged-195-times-year-on-year-2111353166137802752",
-          "date": "10月17日",
-          "desc": "",
-          "dom": true
-        },
-        {
-          "title": "Energy storage driving global green transition",
-          "src": "europe.chinadaily.com.cn",
-          "url": "http://europe.chinadaily.com.cn/a/202610/17/WS6ad2ae71e4b06d4aa0563473.html",
-          "date": "10月17日",
-          "desc": "",
-          "dom": true
-        },
-        {
-          "title": "World First Certified BESS Made With Used EV Batteries Unveiled – NaturalNews . com",
-          "src": "naturalnews.com",
-          "url": "https://www.naturalnews.com/2026-11-26-bess-made-with-used-ev-batteries-unveiled.html",
-          "date": "11月27日",
-          "desc": "",
-          "dom": false
-        }
-      ]
+      "items": []
     },
     {
       "name": "医药行业产业政策与进展",
       "items": [
         {
-          "title": "医保目录“上新” 这些药纳入报销范围",
-          "src": "中国日报财经",
-          "url": "//caijing.chinadaily.com.cn/a/202612/25/WS6b2de9d7e4b0e14252fd3303.html",
-          "date": "12月25日",
-          "desc": "2026-12-2511:55",
+          "title": "Big Pharma Is Making a $162 Billion Bet on China . Washington May Be About to Pull the Plug .",
+          "src": "aol.com",
+          "url": "https://www.aol.com/articles/big-pharma-making-162-billion-163555000.html",
+          "date": "12月29日",
+          "desc": "",
           "dom": true
+        },
+        {
+          "title": "Ono Pharma Announces Settlement of U . S . Patent Infringement Litigation with Amgen Concerning OPDIVO® ( nivolumab ... - Pharma / BioTech / Nutrition - ONO Pharmaceutical Co ., Ltd",
+          "src": "newswiretoday.com",
+          "url": "https://www.newswiretoday.com/news/187299/",
+          "date": "11月26日",
+          "desc": "",
+          "dom": false
         }
       ]
     },
@@ -78,10 +60,34 @@
       "name": "消费产业政策与进展",
       "items": [
         {
-          "title": "2027年“国补”买哪些消费品有补贴 促进绿色智能升级",
-          "src": "中华国内",
-          "url": "https://news.china.com/socialgd/10000169/20261230/50100407.html",
+          "title": "Payments rise as China major shopping promotion season starts",
+          "src": "china.org.cn",
+          "url": "http://www.china.org.cn/2026-10/22/content_118744129.shtml",
+          "date": "10月22日",
+          "desc": "",
+          "dom": true
+        },
+        {
+          "title": "China curbs consumer subsidy programme , showing stimulus limits",
+          "src": "businesstimes.com.sg",
+          "url": "https://www.businesstimes.com.sg/international/global/china-curbs-consumer-subsidy-programme-showing-stimulus-limits",
           "date": "12月30日",
+          "desc": "",
+          "dom": true
+        },
+        {
+          "title": "China retail sales of goods , services up 2 . 6 pct in first three quarters",
+          "src": "en.people.cn",
+          "url": "http://en.people.cn/n3/2026/1019/c90000-20509945.html",
+          "date": "10月19日",
+          "desc": "",
+          "dom": true
+        },
+        {
+          "title": "2nd LD - Writethru : China retail sales strengthen in first three quarters as consumption upgrading continues",
+          "src": "bignewsnetwork.com",
+          "url": "http://www.bignewsnetwork.com/news/279385096/2nd-ld-writethru-china-retail-sales-strengthen-in-first-three-quarters-as-consumption-upgrading-continues",
+          "date": "10月19日",
           "desc": "",
           "dom": true
         }
@@ -91,44 +97,36 @@
       "name": "其它重大政策及事件",
       "items": [
         {
-          "title": "明年1月1日起部分商品关税将调整 会给我们带来哪些实惠和便利？",
+          "title": "降息变加息 利率与AI共振 全球资产重寻定价之锚",
           "src": "中国日报财经",
-          "url": "//caijing.chinadaily.com.cn/a/202612/29/WS6b3307f0e4b0e14252fd3c43.html",
-          "date": "12月29日",
-          "desc": "2026-12-2909:05",
+          "url": "//caijing.chinadaily.com.cn/a/202612/30/WS6b3475d3e4b0e14252fd409a.html",
+          "date": "12月30日",
+          "desc": "2026-12-3011:08",
           "dom": true
         },
         {
-          "title": "内地首次金融业被AI黑客攻击！银行紧急通知拔U盾",
+          "title": "2027年1月起，这些新规将影响你我生活！",
           "src": "中国日报财经",
-          "url": "//caijing.chinadaily.com.cn/a/202612/29/WS6b3307f5e4b0e14252fd3c44.html",
-          "date": "12月29日",
-          "desc": "2026-12-2909:06",
+          "url": "//caijing.chinadaily.com.cn/a/202612/30/WS6b347467e4b0e14252fd4085.html",
+          "date": "12月30日",
+          "desc": "2026-12-3010:58",
           "dom": true
         },
         {
-          "title": "“过山车”行情放缓 机构看多2027年金价走势",
+          "title": "创业板做市商制度落地 壮大稳市力量",
           "src": "中国日报财经",
-          "url": "//caijing.chinadaily.com.cn/a/202612/29/WS6b330840e4b0e14252fd3c49.html",
-          "date": "12月29日",
-          "desc": "2026-12-2909:09",
+          "url": "//caijing.chinadaily.com.cn/a/202612/30/WS6b34745fe4b0e14252fd4084.html",
+          "date": "12月30日",
+          "desc": "2026-12-3011:02",
           "dom": true
         },
         {
-          "title": "京沪高铁一站直达、车次编码改革 28日起铁路出行有变化",
+          "title": "六部门：4项贷款贴息政策延续实施至明年底",
           "src": "中国日报财经",
-          "url": "//caijing.chinadaily.com.cn/a/202612/28/WS6b31c3fee4b0e14252fd37d5.html",
-          "date": "12月28日",
-          "desc": "2026-12-2810:05",
+          "url": "//caijing.chinadaily.com.cn/a/202612/30/WS6b3474eae4b0e14252fd408f.html",
+          "date": "12月30日",
+          "desc": "2026-12-3011:04",
           "dom": true
-        },
-        {
-          "title": "PBOC is expected to set the USD / CNY reference rate at 6 . 6757 – Reuters estimate",
-          "src": "investinglive.com",
-          "url": "https://investinglive.com/central-banks/pboc-is-expected-to-set-the-usd-cny-reference-rate-at-6-6757-reuters-estimate/",
-          "date": "11月24日",
-          "desc": "",
-          "dom": false
         }
       ]
     }

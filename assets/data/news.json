@@ -1,14 +1,23 @@
 {
-  "updated": "2026-12-30 03:52 UTC",
+  "updated": "2026-12-30 13:15 UTC",
   "offline": false,
   "sources": [
     "✅ 天行KEY已配置(145c****)",
     "天行数据·健康/国内",
-    "GDELT·海外FDA与全球进展",
-    "GDELT·政策/医保/行业"
+    "GDELT·国内新药/临床/科研",
+    "GDELT·海外FDA与全球进展"
   ],
   "grouped": {
-    "国内新药/临床/科研": [],
+    "国内新药/临床/科研": [
+      {
+        "title": "Move Aside , Moderna : This mRNA Stock Is Sitting on a Cash Pile and a Deep Cancer Pipeline",
+        "src": "aol.com",
+        "url": "https://www.aol.com/articles/move-aside-moderna-mrna-stock-164300000.html",
+        "date": "10月17日",
+        "desc": "",
+        "dom": false
+      }
+    ],
     "海外FDA与全球进展": [
       {
         "title": "Dr . Falk Pharma and Renexxion Reach Alignment with FDA and EMA on Phase 3 Program for Naronapride in Gastroparesis",
@@ -35,15 +44,6 @@
         "dom": false
       }
     ],
-    "政策/医保/行业": [
-      {
-        "title": "“以旧换新”新目录来了 哪些能省钱 新能源车补贴扩围",
-        "src": "中华国内",
-        "url": "https://news.china.com/socialgd/10000169/20261230/50100412.html",
-        "date": "12月30日",
-        "desc": "",
-        "dom": true
-      }
-    ]
+    "政策/医保/行业": []
   }
 }
