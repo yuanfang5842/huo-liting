@@ -1,13 +1,11 @@
 {
-  "updated": "2026-12-31 13:33 UTC",
+  "updated": "2026-12-31 22:53 UTC",
   "offline": false,
   "sources": [
     "✅ 天行KEY已配置(145c****)",
     "天行数据·财经/国内",
     "GDELT·昨日美股等国外股市表现",
-    "GDELT·商业航天产业政策与进展",
-    "GDELT·医药行业产业政策与进展",
-    "GDELT·消费产业政策与进展",
+    "GDELT·半导体产业政策与进展及风险",
     "GDELT·其它重大政策及事件"
   ],
   "modules": [
@@ -26,52 +24,28 @@
     },
     {
       "name": "半导体产业政策与进展及风险",
-      "items": []
-    },
-    {
-      "name": "商业航天产业政策与进展",
       "items": [
         {
-          "title": "China CERES - 2 rocket returns to flight , placing four satellites into orbit",
-          "src": "globaltimes.cn",
-          "url": "https://www.globaltimes.cn/page/202611/1373836.shtml",
-          "date": "11月7日",
+          "title": "Semiconductor Equipment : China Chip Industry Depends on Foreign Equipment as New US Export Curbs Loom , ETTelecom",
+          "src": "telecom.economictimes.indiatimes.com",
+          "url": "https://telecom.economictimes.indiatimes.com/news/devices/china-reliant-on-foreign-chipmaking-gear-as-us-curbs-loom/137186216",
+          "date": "12月31日",
           "desc": "",
           "dom": true
         },
         {
-          "title": "China Long March rockets carry forward historic grit for new space exploration",
-          "src": "globaltimes.cn",
-          "url": "https://www.globaltimes.cn/page/202610/1372503.shtml",
-          "date": "10月18日",
-          "desc": "",
-          "dom": true
-        },
-        {
-          "title": "China launches 28th batch of internet satellites from Hainan",
-          "src": "thenews.com.pk",
-          "url": "https://www.thenews.com.pk/latest/1421238-china-launches-28th-batch-of-internet-satellites-from-hainan",
-          "date": "10月25日",
-          "desc": "",
-          "dom": true
-        },
-        {
-          "title": "Chinese Commercial Space Financing Set to Top 50 Billion Yuan in 2026 as Firms Race Toward IPOs",
-          "src": "chinatechnews.com",
-          "url": "https://www.chinatechnews.com/2026/11/30/133849-chinese-commercial-space-financing-set-to-top-50-billion-yuan-in-2026-as-firms-race-toward-ipos",
-          "date": "11月29日",
-          "desc": "",
-          "dom": true
-        },
-        {
-          "title": "Amazon Lost 40 Leo Satellites During This Failed Rocket Launch",
-          "src": "bgr.com",
-          "url": "https://www.bgr.com/2322800/how-amazon-lost-40-leo-satellites/",
-          "date": "11月20日",
+          "title": "Elon Musk says ASML and other critical semiconductor equipment suppliers will expedite shipments to Terafab facility targets volume chip production by Q3 - Q4 , 2028 , in  highly aspirational  timeline",
+          "src": "tomshardware.com",
+          "url": "https://www.tomshardware.com/tech-industry/semiconductors/elon-musk-says-asml-and-other-critical-semiconductor-equipment-suppliers-will-expedite-shipments-to-terafab-facility-targets-volume-chip-production-by-q3-q4-2028-in-highly-aspirational-timeline",
+          "date": "10月21日",
           "desc": "",
           "dom": false
         }
       ]
+    },
+    {
+      "name": "商业航天产业政策与进展",
+      "items": []
     },
     {
       "name": "新能源产业政策与进展",
@@ -79,61 +53,11 @@
     },
     {
       "name": "医药行业产业政策与进展",
-      "items": [
-        {
-          "title": "Big Pharma Is Making a $162 Billion Bet on China . Washington May Be About to Pull the Plug .",
-          "src": "aol.com",
-          "url": "https://www.aol.com/articles/big-pharma-making-162-billion-163555000.html",
-          "date": "12月29日",
-          "desc": "",
-          "dom": true
-        },
-        {
-          "title": "Ono Pharma Announces Settlement of U . S . Patent Infringement Litigation with Amgen Concerning OPDIVO® ( nivolumab ... - Pharma / BioTech / Nutrition - ONO Pharmaceutical Co ., Ltd",
-          "src": "newswiretoday.com",
-          "url": "https://www.newswiretoday.com/news/187299/",
-          "date": "11月26日",
-          "desc": "",
-          "dom": false
-        }
-      ]
+      "items": []
     },
     {
       "name": "消费产业政策与进展",
-      "items": [
-        {
-          "title": "Payments rise as China major shopping promotion season starts",
-          "src": "china.org.cn",
-          "url": "http://www.china.org.cn/2026-10/22/content_118744129.shtml",
-          "date": "10月22日",
-          "desc": "",
-          "dom": true
-        },
-        {
-          "title": "China curbs consumer subsidy programme , showing stimulus limits",
-          "src": "businesstimes.com.sg",
-          "url": "https://www.businesstimes.com.sg/international/global/china-curbs-consumer-subsidy-programme-showing-stimulus-limits",
-          "date": "12月30日",
-          "desc": "",
-          "dom": true
-        },
-        {
-          "title": "China retail sales of goods , services up 2 . 6 pct in first three quarters",
-          "src": "en.people.cn",
-          "url": "http://en.people.cn/n3/2026/1019/c90000-20509945.html",
-          "date": "10月19日",
-          "desc": "",
-          "dom": true
-        },
-        {
-          "title": "2nd LD - Writethru : China retail sales strengthen in first three quarters as consumption upgrading continues",
-          "src": "bignewsnetwork.com",
-          "url": "http://www.bignewsnetwork.com/news/279385096/2nd-ld-writethru-china-retail-sales-strengthen-in-first-three-quarters-as-consumption-upgrading-continues",
-          "date": "10月19日",
-          "desc": "",
-          "dom": true
-        }
-      ]
+      "items": []
     },
     {
       "name": "其它重大政策及事件",
@@ -169,14 +93,6 @@
           "date": "12月31日",
           "desc": "2026-12-3114:03",
           "dom": true
-        },
-        {
-          "title": "PBOC is expected to set the USD / CNY reference rate at 6 . 6757 – Reuters estimate",
-          "src": "investinglive.com",
-          "url": "https://investinglive.com/central-banks/pboc-is-expected-to-set-the-usd-cny-reference-rate-at-6-6757-reuters-estimate/",
-          "date": "11月24日",
-          "desc": "",
-          "dom": false
         }
       ]
     }
