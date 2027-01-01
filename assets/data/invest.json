@@ -1,37 +1,114 @@
 {
-  "updated": "2027-01-01 04:14 UTC",
+  "updated": "2027-01-01 14:01 UTC",
   "offline": false,
   "sources": [
     "✅ 天行KEY已配置(145c****)",
     "天行数据·财经/国内",
-    "GDELT·昨日美股等国外股市表现",
+    "GDELT·半导体产业政策与进展及风险",
+    "GDELT·商业航天产业政策与进展",
+    "GDELT·新能源产业政策与进展",
+    "GDELT·消费产业政策与进展",
     "GDELT·其它重大政策及事件"
   ],
   "modules": [
     {
       "name": "昨日美股等国外股市表现",
+      "items": []
+    },
+    {
+      "name": "半导体产业政策与进展及风险",
       "items": [
         {
-          "title": "三大指数集体低开，贵金属、造纸、CPO等跌幅居前 A股开盘齐跌",
-          "src": "中华国内",
-          "url": "https://news.china.com/socialgd/10000169/20261231/50105498.html",
+          "title": "Semiconductor Equipment : China Chip Industry Depends on Foreign Equipment as New US Export Curbs Loom , ETTelecom",
+          "src": "telecom.economictimes.indiatimes.com",
+          "url": "https://telecom.economictimes.indiatimes.com/news/devices/china-reliant-on-foreign-chipmaking-gear-as-us-curbs-loom/137186216",
           "date": "12月31日",
           "desc": "",
           "dom": true
+        },
+        {
+          "title": "Elon Musk says ASML and other critical semiconductor equipment suppliers will expedite shipments to Terafab facility targets volume chip production by Q3 - Q4 , 2028 , in  highly aspirational  timeline",
+          "src": "tomshardware.com",
+          "url": "https://www.tomshardware.com/tech-industry/semiconductors/elon-musk-says-asml-and-other-critical-semiconductor-equipment-suppliers-will-expedite-shipments-to-terafab-facility-targets-volume-chip-production-by-q3-q4-2028-in-highly-aspirational-timeline",
+          "date": "10月21日",
+          "desc": "",
+          "dom": false
         }
       ]
     },
     {
-      "name": "半导体产业政策与进展及风险",
-      "items": []
-    },
-    {
       "name": "商业航天产业政策与进展",
-      "items": []
+      "items": [
+        {
+          "title": "China CERES - 2 rocket returns to flight , placing four satellites into orbit",
+          "src": "globaltimes.cn",
+          "url": "https://www.globaltimes.cn/page/202611/1373836.shtml",
+          "date": "11月7日",
+          "desc": "",
+          "dom": true
+        },
+        {
+          "title": "China Long March rockets carry forward historic grit for new space exploration",
+          "src": "globaltimes.cn",
+          "url": "https://www.globaltimes.cn/page/202610/1372503.shtml",
+          "date": "10月18日",
+          "desc": "",
+          "dom": true
+        },
+        {
+          "title": "China launches 28th batch of internet satellites from Hainan",
+          "src": "thenews.com.pk",
+          "url": "https://www.thenews.com.pk/latest/1421238-china-launches-28th-batch-of-internet-satellites-from-hainan",
+          "date": "10月25日",
+          "desc": "",
+          "dom": true
+        },
+        {
+          "title": "Chinese Commercial Space Financing Set to Top 50 Billion Yuan in 2026 as Firms Race Toward IPOs",
+          "src": "chinatechnews.com",
+          "url": "https://www.chinatechnews.com/2026/11/30/133849-chinese-commercial-space-financing-set-to-top-50-billion-yuan-in-2026-as-firms-race-toward-ipos",
+          "date": "11月29日",
+          "desc": "",
+          "dom": true
+        },
+        {
+          "title": "Amazon Lost 40 Leo Satellites During This Failed Rocket Launch",
+          "src": "bgr.com",
+          "url": "https://www.bgr.com/2322800/how-amazon-lost-40-leo-satellites/",
+          "date": "11月20日",
+          "desc": "",
+          "dom": false
+        }
+      ]
     },
     {
       "name": "新能源产业政策与进展",
-      "items": []
+      "items": [
+        {
+          "title": "Ganfeng Lithium Net profit for first three quarters surged 195 times year - on - year",
+          "src": "autonews.gasgoo.com",
+          "url": "https://autonews.gasgoo.com/articles/ev/ganfeng-lithium-net-profit-for-first-three-quarters-surged-195-times-year-on-year-2111353166137802752",
+          "date": "10月17日",
+          "desc": "",
+          "dom": true
+        },
+        {
+          "title": "Energy storage driving global green transition",
+          "src": "europe.chinadaily.com.cn",
+          "url": "http://europe.chinadaily.com.cn/a/202610/17/WS6ad2ae71e4b06d4aa0563473.html",
+          "date": "10月17日",
+          "desc": "",
+          "dom": true
+        },
+        {
+          "title": "World First Certified BESS Made With Used EV Batteries Unveiled – NaturalNews . com",
+          "src": "naturalnews.com",
+          "url": "https://www.naturalnews.com/2026-11-26-bess-made-with-used-ev-batteries-unveiled.html",
+          "date": "11月27日",
+          "desc": "",
+          "dom": false
+        }
+      ]
     },
     {
       "name": "医药行业产业政策与进展",
@@ -39,7 +116,16 @@
     },
     {
       "name": "消费产业政策与进展",
-      "items": []
+      "items": [
+        {
+          "title": "燃油车退出国补 汽车大省面临大考 转型压力加剧",
+          "src": "中华国内",
+          "url": "https://news.china.com/socialgd/10000169/20270101/50111156.html",
+          "date": "1月1日",
+          "desc": "",
+          "dom": true
+        }
+      ]
     },
     {
       "name": "其它重大政策及事件",
