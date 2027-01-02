@@ -1,5 +1,5 @@
 {
-  "updated": "2027-01-02 03:49 UTC",
+  "updated": "2027-01-02 12:42 UTC",
   "offline": false,
   "sources": [
     "✅ 天行KEY已配置(145c****)",
@@ -36,6 +36,30 @@
           "src": "中华国内",
           "url": "https://news.china.com/socialgd/10000169/20270101/50111156.html",
           "date": "1月1日",
+          "desc": "",
+          "dom": true
+        },
+        {
+          "title": "Payments rise as China major shopping promotion season starts",
+          "src": "china.org.cn",
+          "url": "http://www.china.org.cn/2026-10/22/content_118744129.shtml",
+          "date": "10月22日",
+          "desc": "",
+          "dom": true
+        },
+        {
+          "title": "China curbs consumer subsidy programme , showing stimulus limits",
+          "src": "businesstimes.com.sg",
+          "url": "https://www.businesstimes.com.sg/international/global/china-curbs-consumer-subsidy-programme-showing-stimulus-limits",
+          "date": "12月30日",
+          "desc": "",
+          "dom": true
+        },
+        {
+          "title": "China retail sales of goods , services up 2 . 6 pct in first three quarters",
+          "src": "en.people.cn",
+          "url": "http://en.people.cn/n3/2026/1019/c90000-20509945.html",
+          "date": "10月19日",
           "desc": "",
           "dom": true
         }
@@ -75,6 +99,14 @@
           "date": "12月31日",
           "desc": "2026-12-3114:03",
           "dom": true
+        },
+        {
+          "title": "PBOC is expected to set the USD / CNY reference rate at 6 . 6757 – Reuters estimate",
+          "src": "investinglive.com",
+          "url": "https://investinglive.com/central-banks/pboc-is-expected-to-set-the-usd-cny-reference-rate-at-6-6757-reuters-estimate/",
+          "date": "11月24日",
+          "desc": "",
+          "dom": false
         }
       ]
     }
