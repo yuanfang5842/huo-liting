@@ -1,11 +1,9 @@
 {
-  "updated": "2027-01-01 22:57 UTC",
+  "updated": "2027-01-02 03:49 UTC",
   "offline": false,
   "sources": [
     "✅ 天行KEY已配置(145c****)",
     "天行数据·财经/国内",
-    "GDELT·半导体产业政策与进展及风险",
-    "GDELT·新能源产业政策与进展",
     "GDELT·消费产业政策与进展",
     "GDELT·其它重大政策及事件"
   ],
@@ -16,24 +14,7 @@
     },
     {
       "name": "半导体产业政策与进展及风险",
-      "items": [
-        {
-          "title": "Semiconductor Equipment : China Chip Industry Depends on Foreign Equipment as New US Export Curbs Loom , ETTelecom",
-          "src": "telecom.economictimes.indiatimes.com",
-          "url": "https://telecom.economictimes.indiatimes.com/news/devices/china-reliant-on-foreign-chipmaking-gear-as-us-curbs-loom/137186216",
-          "date": "12月31日",
-          "desc": "",
-          "dom": true
-        },
-        {
-          "title": "Elon Musk says ASML and other critical semiconductor equipment suppliers will expedite shipments to Terafab facility targets volume chip production by Q3 - Q4 , 2028 , in  highly aspirational  timeline",
-          "src": "tomshardware.com",
-          "url": "https://www.tomshardware.com/tech-industry/semiconductors/elon-musk-says-asml-and-other-critical-semiconductor-equipment-suppliers-will-expedite-shipments-to-terafab-facility-targets-volume-chip-production-by-q3-q4-2028-in-highly-aspirational-timeline",
-          "date": "10月21日",
-          "desc": "",
-          "dom": false
-        }
-      ]
+      "items": []
     },
     {
       "name": "商业航天产业政策与进展",
@@ -41,32 +22,7 @@
     },
     {
       "name": "新能源产业政策与进展",
-      "items": [
-        {
-          "title": "Ganfeng Lithium Net profit for first three quarters surged 195 times year - on - year",
-          "src": "autonews.gasgoo.com",
-          "url": "https://autonews.gasgoo.com/articles/ev/ganfeng-lithium-net-profit-for-first-three-quarters-surged-195-times-year-on-year-2111353166137802752",
-          "date": "10月17日",
-          "desc": "",
-          "dom": true
-        },
-        {
-          "title": "Energy storage driving global green transition",
-          "src": "europe.chinadaily.com.cn",
-          "url": "http://europe.chinadaily.com.cn/a/202610/17/WS6ad2ae71e4b06d4aa0563473.html",
-          "date": "10月17日",
-          "desc": "",
-          "dom": true
-        },
-        {
-          "title": "World First Certified BESS Made With Used EV Batteries Unveiled – NaturalNews . com",
-          "src": "naturalnews.com",
-          "url": "https://www.naturalnews.com/2026-11-26-bess-made-with-used-ev-batteries-unveiled.html",
-          "date": "11月27日",
-          "desc": "",
-          "dom": false
-        }
-      ]
+      "items": []
     },
     {
       "name": "医药行业产业政策与进展",
@@ -80,30 +36,6 @@
           "src": "中华国内",
           "url": "https://news.china.com/socialgd/10000169/20270101/50111156.html",
           "date": "1月1日",
-          "desc": "",
-          "dom": true
-        },
-        {
-          "title": "Payments rise as China major shopping promotion season starts",
-          "src": "china.org.cn",
-          "url": "http://www.china.org.cn/2026-10/22/content_118744129.shtml",
-          "date": "10月22日",
-          "desc": "",
-          "dom": true
-        },
-        {
-          "title": "China curbs consumer subsidy programme , showing stimulus limits",
-          "src": "businesstimes.com.sg",
-          "url": "https://www.businesstimes.com.sg/international/global/china-curbs-consumer-subsidy-programme-showing-stimulus-limits",
-          "date": "12月30日",
-          "desc": "",
-          "dom": true
-        },
-        {
-          "title": "China retail sales of goods , services up 2 . 6 pct in first three quarters",
-          "src": "en.people.cn",
-          "url": "http://en.people.cn/n3/2026/1019/c90000-20509945.html",
-          "date": "10月19日",
           "desc": "",
           "dom": true
         }
@@ -143,14 +75,6 @@
           "date": "12月31日",
           "desc": "2026-12-3114:03",
           "dom": true
-        },
-        {
-          "title": "PBOC is expected to set the USD / CNY reference rate at 6 . 6757 – Reuters estimate",
-          "src": "investinglive.com",
-          "url": "https://investinglive.com/central-banks/pboc-is-expected-to-set-the-usd-cny-reference-rate-at-6-6757-reuters-estimate/",
-          "date": "11月24日",
-          "desc": "",
-          "dom": false
         }
       ]
     }

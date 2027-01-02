@@ -1,13 +1,57 @@
 {
-  "updated": "2027-01-01 22:57 UTC",
-  "offline": true,
+  "updated": "2027-01-02 03:49 UTC",
+  "offline": false,
   "sources": [
     "✅ 天行KEY已配置(145c****)",
-    "天行数据·健康/国内"
+    "天行数据·健康/国内",
+    "GDELT·国内新药/临床/科研",
+    "GDELT·海外FDA与全球进展"
   ],
   "grouped": {
-    "国内新药/临床/科研": [],
-    "海外FDA与全球进展": [],
+    "国内新药/临床/科研": [
+      {
+        "title": "IASO Bio Announces NMPA IND Approval for IASO208 , Advancing Its In Vivo CAR - T Platform into Synchronized U . S .- China Clinical Development",
+        "src": "prnewswire.com",
+        "url": "https://www.prnewswire.com/news-releases/iaso-bio-announces-nmpa-ind-approval-for-iaso208-advancing-its-in-vivo-car-t-platform-into-synchronized-uschina-clinical-development-302935962.html",
+        "date": "11月11日",
+        "desc": "",
+        "dom": true
+      },
+      {
+        "title": "Move Aside , Moderna : This mRNA Stock Is Sitting on a Cash Pile and a Deep Cancer Pipeline",
+        "src": "aol.com",
+        "url": "https://www.aol.com/articles/move-aside-moderna-mrna-stock-164300000.html",
+        "date": "10月17日",
+        "desc": "",
+        "dom": false
+      }
+    ],
+    "海外FDA与全球进展": [
+      {
+        "title": "FDA Grants Accelerated Approval to Velexbru for Relapsed PCNSL",
+        "src": "curetoday.com",
+        "url": "https://www.curetoday.com/view/fda-grants-accelerated-approval-to-velexbru-for-relapsed-pcnsl",
+        "date": "12月3日",
+        "desc": "",
+        "dom": false
+      },
+      {
+        "title": "Will the FDA approve psilocybin therapy ? Comp360 decision expected July 2027 .",
+        "src": "reason.com",
+        "url": "https://reason.com/2026/12/30/psilocybin-therapy-could-get-fda-approval-in-2027-but-will-you-be-able-to-get-it/",
+        "date": "12月30日",
+        "desc": "",
+        "dom": false
+      },
+      {
+        "title": "Psilocybin Drug for Hard - to - Treat Depression Gets FDA Review , With a Decision Expected by July 4 , 2027",
+        "src": "medicaldaily.com",
+        "url": "https://www.medicaldaily.com/fda-review-comp360-psilocybin-depression-july-2027-482842",
+        "date": "12月27日",
+        "desc": "",
+        "dom": false
+      }
+    ],
     "政策/医保/行业": []
   }
 }
